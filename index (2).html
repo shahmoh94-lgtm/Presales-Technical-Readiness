@@ -1,0 +1,1093 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Progression Pre-Sales & Technical Readiness</title>
+<meta name="description" content="Solution briefings, customer questions, industry playbooks and meeting prep for Progression pre-sales and technical teams.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#071827;--bg2:#0F2C46;--bg3:#111827;--card:#0d2338;--line:#1d3a57;--navy:#292345;--red:#EA3136;--coral:#ED6A59;--peach:#F8A38C;--text:#E6EDF5;--muted:#93A7BD;--ok:#4ade80;--warn:#fbbf24;--radius:14px}
+  *{box-sizing:border-box} html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 Roboto,system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+  h1,h2,h3,h4,h5,.btn,.chip,.tab,.navtab{font-family:Poppins,system-ui,sans-serif}
+  a{color:var(--peach)} button{font:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--coral);outline-offset:2px}
+
+  header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:3px solid var(--coral)}
+  .bar{max-width:1440px;margin:0 auto;padding:12px 24px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:14px;margin-right:auto;min-width:240px}
+  .logo-link{display:flex;align-items:center} .logo-img{height:34px;width:auto;display:block}
+  .logo-fallback{font:700 22px Poppins;color:#292345}
+  .divider{width:1px;height:34px;background:#d6dde6}
+  .brand h1{font-size:17px;margin:0;font-weight:600;color:#292345} .brand p{margin:0;color:#5b6b7f;font-size:12.5px}
+  .switcher{display:flex;background:#f3f6fa;border:1px solid #d6dde6;border-radius:10px;padding:3px}
+  .switcher a{font:500 13px Poppins;text-decoration:none;color:#4b5a6c;padding:7px 12px;border-radius:8px;white-space:nowrap}
+  .switcher a.on{background:#292345;color:#fff}
+  .indpick{display:flex;align-items:center;gap:8px;font:500 12.5px Poppins;color:#4b5a6c}
+  .indpick select{max-width:240px}
+  header select,header input{padding:10px 12px;border-radius:10px;border:1px solid #d6dde6;background:#f3f6fa;color:#1b2533;font-size:14px}
+  .search{position:relative;flex:1 1 220px;max-width:320px}
+  .search input{width:100%;padding-left:36px}
+  .search svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:#5b6b7f}
+
+  .btn{border:1px solid var(--line);background:var(--bg2);color:var(--text);padding:9px 14px;border-radius:10px;font-size:13px;font-weight:500;display:inline-flex;gap:7px;align-items:center;white-space:nowrap;transition:.15s;text-decoration:none}
+  .btn:hover{border-color:var(--coral);color:#fff}
+  .btn.primary{background:var(--coral);border-color:var(--coral);color:#fff} .btn.primary:hover{background:var(--red);border-color:var(--red)}
+  .btn.sm{padding:6px 10px;font-size:12px;border-radius:8px} .btn.ghost{background:transparent}
+
+  .subnav{max-width:1440px;margin:0 auto;padding:16px 24px 0;display:flex;gap:6px;flex-wrap:wrap}
+  .navtab{border:1px solid var(--line);color:var(--muted);font-size:13px;font-weight:500;padding:8px 16px;border-radius:20px;text-decoration:none}
+  .navtab.on{background:var(--bg2);border-color:var(--coral);color:#fff}
+
+  .wrap{max-width:1440px;margin:0 auto;padding:18px 24px 60px}
+  .cols{display:grid;grid-template-columns:250px 1fr;gap:26px}
+  nav.side{position:sticky;top:90px;align-self:start;max-height:calc(100vh - 110px);overflow:auto}
+  .side h4{font-size:11px;letter-spacing:1.2px;text-transform:uppercase;color:var(--muted);margin:4px 10px 8px;font-weight:600}
+  .side button{display:flex;justify-content:space-between;width:100%;text-align:left;background:none;border:0;color:var(--text);padding:9px 12px;border-radius:9px;font-size:14px}
+  .side button:hover{background:var(--bg2)} .side button.active{background:var(--bg2);color:#fff;box-shadow:inset 3px 0 0 var(--coral)}
+  .side .count{color:var(--muted);font-size:12px}
+
+  .intro{display:flex;justify-content:space-between;gap:16px;align-items:flex-end;flex-wrap:wrap;margin-bottom:16px}
+  .intro h2{margin:0;font-size:22px;font-weight:600} .intro p{margin:4px 0 0;color:var(--muted);font-size:13.5px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px;display:flex;flex-direction:column;gap:10px;text-decoration:none;color:inherit;transition:.15s}
+  a.card:hover{border-color:var(--coral)}
+  .card h3{margin:0;font-size:15.5px;font-weight:600;line-height:1.3} .card p{margin:0;color:var(--muted);font-size:13px}
+  .top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}
+  .chip{display:inline-block;font-size:11px;font-weight:500;padding:3px 9px;border-radius:20px;background:rgba(248,163,140,.12);color:var(--peach);white-space:nowrap}
+  .chip.n{background:rgba(147,167,189,.12);color:var(--muted)} .chip.g{background:rgba(74,222,128,.12);color:#86efac}
+  .chips{display:flex;flex-wrap:wrap;gap:6px}
+
+  .back{background:none;border:0;color:var(--muted);padding:0;font-size:13px}
+  .back:hover{color:var(--peach)}
+  .dhead{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;flex-wrap:wrap;margin:8px 0 14px}
+  .dhead h2{margin:6px 0 4px;font-size:24px;font-weight:600}
+  .tabs{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:18px}
+  .tab{background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);font-size:14px;font-weight:500;padding:10px 14px;margin-bottom:-1px}
+  .tab.on{color:#fff;border-bottom-color:var(--coral)}
+  .panel{display:grid;gap:14px} .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:16px 18px}
+  .box h4{margin:0 0 10px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--peach);font-weight:600;display:flex;justify-content:space-between;align-items:center;gap:10px}
+  .box ul,.box ol{margin:0;padding-left:20px} .box li{margin-bottom:6px} .box p{margin:0 0 8px} .box p:last-child{margin:0}
+  .lead{font-size:15.5px;color:#fff}
+  .note{font-size:12.5px;color:var(--muted);margin-top:8px}
+  .warn{border-color:rgba(251,191,36,.45);background:rgba(251,191,36,.06)} .warn h4{color:var(--warn)}
+
+  details.qa{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:0 14px;margin-bottom:8px}
+  details.qa summary{cursor:pointer;padding:12px 0;font:500 14.5px Poppins;list-style:none;display:flex;gap:10px;align-items:flex-start}
+  details.qa summary::-webkit-details-marker{display:none}
+  details.qa summary::before{content:"+";color:var(--coral);font-weight:700;width:12px;flex:0 0 12px}
+  details.qa[open] summary::before{content:"–"}
+  details.qa summary .q{flex:1} .qa .ans{padding:0 0 14px 22px;color:#d6e1ec}
+  .tag{font:500 10.5px Roboto;padding:2px 8px;border-radius:20px;background:rgba(147,167,189,.15);color:var(--muted);white-space:nowrap}
+  .tag.Security{background:rgba(237,106,89,.15);color:var(--peach)} .tag.Compliance{background:rgba(251,191,36,.12);color:#fcd34d}
+  .tag.Commercial{background:rgba(74,222,128,.1);color:#86efac} .tag.Operations{background:rgba(96,165,250,.12);color:#93c5fd}
+  table.t{width:100%;border-collapse:collapse;font-size:14px}
+  table.t th,table.t td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+  table.t th{font:600 12px Poppins;color:var(--muted);text-transform:uppercase;letter-spacing:.8px}
+  table.t td:first-child{color:#fff;font-weight:500;width:34%}
+
+  /* Prep builder */
+  .prep{display:grid;grid-template-columns:360px 1fr;gap:22px;align-items:start}
+  .form{display:grid;gap:14px;position:sticky;top:90px;max-height:calc(100vh - 110px);overflow:auto;padding-right:4px}
+  .form label.l{display:block;font-size:12.5px;color:var(--muted);margin-bottom:6px}
+  .form input[type=text],.form select{width:100%;padding:9px 12px;border-radius:9px;border:1px solid var(--line);background:var(--bg2);color:var(--text);font:14px Roboto}
+  .seg{display:grid;gap:6px}
+  .seg label,.solpick label{display:flex;gap:9px;align-items:flex-start;padding:8px 10px;border-radius:9px;border:1px solid var(--line);background:var(--bg);cursor:pointer;font-size:13.5px}
+  .seg label.on,.solpick label.on{border-color:var(--coral)}
+  .seg input,.solpick input{accent-color:var(--coral);margin-top:3px}
+  .solpick{display:grid;gap:5px} .solpick h5{margin:10px 0 4px;font:600 11px Poppins;letter-spacing:1px;text-transform:uppercase;color:var(--muted)}
+  .sug{font-size:10.5px;color:#86efac;margin-left:auto;white-space:nowrap}
+  .sheet{background:#fff;color:#1b2533;border-radius:var(--radius);padding:28px 32px;font-size:14px;line-height:1.6}
+  .sheet h2{margin:0 0 4px;font-size:22px;color:#292345} .sheet h3{margin:22px 0 8px;font-size:15px;color:#292345;border-bottom:2px solid #f3d3cb;padding-bottom:4px}
+  .sheet h4{margin:14px 0 6px;font-size:14px;color:#c2412f} .sheet ul,.sheet ol{margin:4px 0 8px;padding-left:20px} .sheet li{margin-bottom:4px}
+  .sheet .meta{color:#5b6b7f;font-size:13px} .sheet .sbox{border:1px solid #e3e8ef;border-radius:10px;padding:12px 16px;margin:10px 0;background:#fafbfd}
+  .sheet .qline b{color:#292345} .sheet .muted{color:#5b6b7f}
+  .empty{padding:60px 20px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:var(--radius)}
+
+  /* Practice */
+  .flash{max-width:760px;margin:0 auto}
+  .fcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px 32px;min-height:280px;display:flex;flex-direction:column;gap:14px}
+  .fcard .q{font:600 20px/1.4 Poppins;color:#fff}
+  .fcard .a{background:#f7f9fc;color:#1b2533;border-radius:12px;padding:16px 18px;font-size:15px}
+  .fbar{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin:14px 0}
+  .prog{height:6px;background:var(--line);border-radius:6px;overflow:hidden;flex:1;min-width:120px} .prog i{display:block;height:100%;background:var(--coral)}
+  .filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+  .filters select{padding:9px 12px;border-radius:9px;border:1px solid var(--line);background:var(--bg2);color:var(--text);font:14px Roboto}
+
+  .toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:#fff;color:#0b1f33;padding:10px 18px;border-radius:10px;font:500 14px Poppins;opacity:0;transition:.2s;z-index:60;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  .toast.show{opacity:1;transform:translateX(-50%)}
+  footer{max-width:1440px;margin:0 auto;padding:0 24px 30px;color:var(--muted);font-size:12px}
+
+  @media (max-width:1100px){.prep{grid-template-columns:1fr}.form{position:static;max-height:none}}
+  @media (max-width:960px){
+    header{position:static}
+    .cols{grid-template-columns:1fr}
+    nav.side{position:static;max-height:none;display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
+    nav.side h4{display:none} .side button{width:auto;white-space:nowrap;gap:8px;background:var(--bg2)}
+    .two{grid-template-columns:1fr}
+  }
+  @media (max-width:520px){.bar,.subnav{padding-left:14px;padding-right:14px}.wrap{padding:14px}.logo-img{height:28px}.divider{height:28px}.sheet{padding:20px}.fcard{padding:20px}}
+  @media print{
+    header,.subnav,nav.side,.tabs,.btn,footer,.back,.form,.noprint{display:none!important}
+    body{background:#fff;color:#000} .wrap,.prep,.cols{display:block;padding:0}
+    .sheet{padding:0;border-radius:0} .box{border-color:#ccc;background:#fff;color:#000}
+  }
+  /* v2 additions */
+  .box h4 .btn,.box h4 .chip{text-transform:none;letter-spacing:0}
+  .step{display:flex;gap:12px;align-items:flex-start}
+  .sn{flex:0 0 26px;height:26px;border-radius:50%;background:var(--coral);color:#fff;display:grid;place-items:center;font:600 13px Poppins;margin-top:22px}
+  .pills{display:flex;flex-wrap:wrap;gap:6px}
+  .pill{border:1px solid var(--line);background:var(--bg);color:var(--text);padding:7px 12px;border-radius:20px;font:500 12.5px Poppins}
+  .pill.sm{font-size:12px;padding:5px 10px}
+  .pill.on{background:var(--coral);border-color:var(--coral);color:#fff}
+  .sheet .shead{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}
+  .quick{background:#fff7f4;border:1px solid #f6cfc4;border-radius:12px;padding:16px 18px;margin:14px 0 16px}
+  .quick .qt{font:700 12px Poppins;letter-spacing:1px;text-transform:uppercase;color:#c2412f;margin-bottom:8px}
+  .quick h5{margin:10px 0 4px;font:600 12.5px Poppins;color:#292345}
+  .quick p{margin:0 0 6px}
+  .qgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  .why{background:rgba(237,106,89,.08);border-left:3px solid var(--coral);padding:8px 12px;border-radius:6px}
+  .sheet .why{background:#fff;color:#1b2533}
+  .confirm{margin-top:10px;background:#fffbeb;border:1px solid #fde68a;border-radius:10px;padding:10px 14px}
+  .confirm h5{color:#92400e!important;margin-top:0!important}
+  ul.tight{margin:2px 0 4px;padding-left:18px} ul.tight li{margin-bottom:2px}
+  details.sd{border-top:1px solid #e3e8ef;padding:4px 0}
+  details.sd>summary{cursor:pointer;font:600 14.5px Poppins;color:#292345;padding:10px 0;list-style:none}
+  details.sd>summary::-webkit-details-marker{display:none}
+  details.sd>summary::before{content:"+ ";color:#c2412f} details.sd[open]>summary::before{content:"– "}
+  .mtag{font:500 10.5px Roboto;background:#eef2f7;color:#4b5a6c;padding:1px 7px;border-radius:10px}
+  .sempty{padding:50px 20px;text-align:center;color:#5b6b7f}
+  .jump{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 14px}
+  .jump a{font:500 12.5px Poppins;color:var(--muted);text-decoration:none;border:1px solid var(--line);padding:6px 12px;border-radius:20px}
+  .jump a:hover{color:#fff;border-color:var(--coral)}
+  .hint{font:400 11.5px Roboto;text-transform:none;letter-spacing:0;color:var(--muted)}
+  .whybox{border-color:var(--coral);background:rgba(237,106,89,.07)}
+  details.sdd>summary{cursor:pointer;list-style:none} details.sdd>summary::-webkit-details-marker{display:none}
+  .tl{display:grid;gap:12px}
+  .tli{display:grid;grid-template-columns:170px 1fr;gap:16px;align-items:start}
+  .tld{display:flex;flex-direction:column;padding-top:16px;border-right:2px solid var(--line);padding-right:14px;min-height:100%}
+  .tld b{font:600 16px Poppins;color:#fff} .tld span{font-size:12.5px;color:var(--muted)}
+  .tli.up .tld{border-right-color:var(--coral)}
+  @media (max-width:700px){.qgrid{grid-template-columns:1fr}.tli{grid-template-columns:1fr}.tld{border-right:0;padding:0}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <div class="brand">
+      <a href="https://www.progression.com" target="_blank" rel="noopener" class="logo-link" title="Progression Infonet">
+        <img src="logo.png" alt="Progression" class="logo-img" onerror="this.parentNode.outerHTML='<span class=&quot;logo-fallback&quot;>Progression</span>'">
+      </a>
+      <span class="divider" aria-hidden="true"></span>
+      <div><h1>Pre-Sales &amp; Technical Readiness</h1><p>Solution briefings · Customer questions · Industry playbooks</p></div>
+    </div>
+    <nav class="switcher" aria-label="Switch tool">
+      <a href="https://shahmoh94-lgtm.github.io/Outbound-Email-Repository-Sales-and-Marketing/">Emails</a>
+      <a href="https://shahmoh94-lgtm.github.io/Outbound-Call-Scripts-Sales-and-Marketing/">Call Scripts</a>
+      <a href="./" class="on">Pre-Sales</a>
+    </nav>
+    <label class="indpick">Industry
+      <select id="ind" aria-label="Industry you are preparing for"></select>
+    </label>
+    <div class="search">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search questions, solutions, regulations…" aria-label="Search">
+    </div>
+  </div>
+</header>
+
+<div class="subnav">
+  <a class="navtab" href="#prep" data-view="prep">Prepare a meeting</a>
+  <a class="navtab" href="#solutions" data-view="solutions">Solution briefings</a>
+  <a class="navtab" href="#industries" data-view="industries">Industry playbooks</a>
+  <a class="navtab" href="#regs" data-view="regs">Regulations</a>
+  <a class="navtab" href="#search" data-view="search" style="display:none">Search</a>
+</div>
+
+<div class="wrap" id="main"></div>
+
+<footer>Internal enablement resource · Progression Infonet Pvt. Ltd. · Industry and regulatory content researched December 2026; check status before quoting dates. Model answers are guidance: confirm SLAs, certifications and commercial terms with the solution owner before committing to a customer.</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+/* =========================================================
+   INDUSTRIES
+   buckets: cloud, infra, security, ops, ai
+   Research as of December 2026. Review dates and status periodically.
+   ========================================================= */
+const REG = {
+ dpdp:{when:"2027-05-13", whenLabel:"Main obligations apply", name:"DPDP Act 2023 & DPDP Rules 2025", scope:"All industries handling personal data", status:"Rules notified 13 Nov 2025. Most obligations (notice, consent, security safeguards, breach reporting, retention) apply from 13 May 2027.", talk:"Personal data mapping, consent, breach detection and reporting, access controls, DLP and encryption all need to be in place before May 2027.", src:"https://www.barandbench.com/law-firms/view-point/meity-notifies-final-digital-personal-data-protection-rules-2025"},
+ certin:{when:"2022-06-27", whenLabel:"In force", name:"CERT-In Directions (April 2022)", scope:"Service providers, intermediaries, data centres, body corporates", status:"In force since June 2022.", talk:"Cyber incidents must be reported to CERT-In within 6 hours, and ICT system logs kept for a rolling 180 days within India. This drives SIEM, log retention and 24x7 SOC needs.", src:"https://linklaters.com/insights/blogs/digilinks/2022/may/india-new-and-onerous-cyber-security-framework-and-breach-reporting-obligations"},
+ sebi:{when:"2025-08-31", whenLabel:"Compliance deadline (most entities)", name:"SEBI CSCRF", scope:"SEBI-regulated entities (brokers, AMCs, depositories, exchanges, etc.)", status:"Issued Aug 2024; compliance date for most entities extended to 31 Aug 2025.", talk:"Covers governance, identify, protect, detect, respond and recover. Expect questions on SOC coverage, VAPT, cyber resilience testing and audit evidence.", src:"https://www.taxmann.com/post/blog/sebi-extends-cscrf-deadline-for-regulated-entities"},
+ rbi:{when:"2026-07-31", whenLabel:"Issued, in force", name:"RBI Cybersecurity, Technology Risk, Resilience & Assurance Directions 2026", scope:"NBFCs, All India Financial Institutions (and related RBI IT/outsourcing directions for banks)", status:"Issued 2026 (AIFI directions dated 31 Jul 2026), in force on issue.", talk:"Includes baseline controls such as asset inventory, DLP, BCP/DR, incident response, and a dedicated chapter on the Cyber Security Operations Centre. Outsourcing directions separately cover SOC outsourcing and cloud usage.", src:"https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13597"},
+ cea:{when:"2027-04-01", whenLabel:"Comes into force", name:"CEA (Cyber Security in Power Sector) Regulations 2026", scope:"Power generation, transmission, distribution entities and their vendors", status:"Notified 31 Jul 2026; in force from 1 Apr 2027.", talk:"Makes power-sector cybersecurity mandatory, with the strictest controls on OT (isolation, encryption, India-based storage) and restrictions on remote operation from outside India.", src:"https://powerline.net.in/expert-opinion/powering-change-new-regulations-bring-cybersecurity-to-the-forefront-of-grid-modernisation-12866588"},
+ schedm:{when:"2026-01-01", whenLabel:"Applies to all units", name:"Revised Schedule M (GMP)", scope:"Pharmaceutical manufacturers in India", status:"All units expected to conform from 1 Jan 2026.", talk:"Raises expectations on quality systems, data integrity and audit trails, pushing a move from paper to validated computerised systems.", src:"https://www.business-standard.com/health/small-pharma-companies-get-1-year-breather-to-implement-schedule-m-125021201111_1.html"},
+ csa:{when:"2025-09-24", whenLabel:"Final guidance published", name:"FDA Computer Software Assurance (CSA) guidance", scope:"Export-focused pharma and medical device makers", status:"Final guidance published Sept 2025.", talk:"Shifts validation from document-heavy CSV to risk-based assurance. Relevant when discussing validated cloud, MES/LIMS hosting and change management.", src:"https://www.pharmanow.live/regulatory-intelligence/future-of-computerized-systems-validation-csv"},
+ ais:{when:"2026-10-01", whenLabel:"First phase proposed (draft)", name:"AIS-189 / AIS-190 (vehicle cybersecurity & software updates)", scope:"Vehicle OEMs and Tier-1 suppliers", status:"Draft rules (Rule 125-T / 125-U) propose mandatory compliance, phased from Oct 2026 to Oct 2029.", talk:"Aligned with UNECE R155/R156. Drives secure engineering environments, OTA update infrastructure, supplier security and vehicle SOC discussions.", src:"https://www.autocarpro.in/news/india-drafts-mandatory-cybersecurity-software-update-rules-for-connected-and-autonomous-vehicles-133260"},
+ pci:{when:"2025-03-31", whenLabel:"All requirements mandatory", name:"PCI DSS v4.0 / v4.0.1", scope:"Any business storing, processing or transmitting card data", status:"All future-dated requirements mandatory since 31 Mar 2025.", talk:"Includes e-commerce payment page script controls (6.4.3, 11.6.1), stronger authentication and targeted risk analysis. Relevant to retail and consumer brands with online stores.", src:"https://blog.pcisecuritystandards.org/coffee-with-the-council-podcast-guidance-for-pci-dss-e-commerce-requirements-effective-after-31-march-2025"},
+ iec:{when:"", whenLabel:"Ongoing standard", name:"IEC 62443 (industrial automation security)", scope:"Manufacturing, energy, process industries (OT)", status:"International standard; parts updated 2025–26 including IIoT device security.", talk:"Zone-and-conduit segmentation and security levels (SL1–SL4). A common reference when customers ask how IT security extends to plant networks.", src:"https://iiot-world.com/ics-security/ot-cybersecurity-manufacturing-2026"}
+};
+
+const IND = [
+{id:"manufacturing", whynow:"Ransomware gangs are hitting plants harder than any other sector, and DPDP obligations apply from May 2027.", name:"Manufacturing (Industrial & Engineering)",
+ summary:"Multi-plant operations where uptime is everything. IT and OT are converging, ERP and MES drive production, and ransomware gangs target plants because downtime creates pressure to pay.",
+ trends:["Manufacturing was the most targeted sector for ransomware in 2025, and India recorded the second-highest number of manufacturing incidents (201) after the US.","IT/OT convergence: plants connecting PLCs, SCADA and MES to ERP and cloud analytics, expanding the attack surface.","Smart factory initiatives (IIoT, predictive maintenance, digital twins) needing edge compute and reliable networks.","Third-party and vendor remote access becoming a primary attack route into plants.","IEC 62443 becoming the reference framework for OT security programmes."],
+ pains:["Unplanned downtime from IT outages or cyber incidents halting production","Flat networks with little separation between office IT and plant OT","Legacy, unpatchable OT systems and Windows versions on the shop floor","ERP/SAP performance and DR gaps across plants","Small central IT team supporting many remote plants"],
+ regs:["certin","dpdp","iec"],
+ priority:["network-security","soc","hosted-erp","draas","backup","rimm","facility-management","network","ztna-sase"],
+ q:{cloud:["Can our SAP/ERP move to your cloud without affecting plant connectivity if the WAN link drops?","How do you handle latency-sensitive MES integrations if ERP is hosted off-site?"],
+    infra:["Can you design for plants with limited IT space and unreliable power?","How do you size edge compute for IIoT and analytics at each plant?"],
+    security:["Can your SOC monitor OT networks without disrupting PLCs or SCADA?","How do you segment IT and OT, and does it follow IEC 62443 zones and conduits?","How do you control vendor remote access to plant equipment?"],
+    ops:["How quickly can on-site engineers reach a remote plant, and what is covered remotely?","Can you recover a plant's critical systems within one shift after a ransomware attack?"],
+    ai:["Which predictive maintenance use cases work with our existing sensor data?","Can automation handle purchase orders and GRN matching across plants?"]},
+ starters:["How would a 24-hour IT outage affect production and dispatch at your biggest plant?","How are plant networks separated from the office network today?","Who has remote access to plant systems, including OEM vendors?","Which systems would you recover first after a ransomware attack?"],
+ watch:["Never propose scanning or agents on OT systems without the plant/OT team's approval. Start with passive monitoring.","Plant teams care about safety and uptime first; frame security as protecting production."],
+ src:["https://blog.checkpoint.com/security/why-manufacturing-cyber-security-is-becoming-more-complex-as-cyber-attacks-accelerate","https://iiot-world.com/ics-security/ot-cybersecurity-manufacturing-2026"]},
+
+{id:"automotive", whynow:"AIS-189/190 compliance is proposed to phase in from Oct 2026, and OEMs already ask suppliers for cybersecurity evidence.", name:"Automotive & Auto Components",
+ summary:"OEMs and Tier-1/2 suppliers running just-in-time production, connected and software-defined vehicles, and global supply chains, now facing new vehicle cybersecurity rules in India.",
+ trends:["India's draft rules propose making AIS-189 (cybersecurity management) and AIS-190 (software update management) mandatory, phased from Oct 2026 to Oct 2029.","Software-defined vehicles and OTA updates increasing the need for secure engineering and update infrastructure.","Export suppliers needing alignment with UNECE R155/R156 and ISO/SAE 21434.","EV and battery programmes adding new plants, test labs and data-heavy engineering.","Just-in-time supply chains where an IT outage at a supplier can stop an OEM line."],
+ pains:["Production line stoppages from IT/ERP outages","Engineering data (CAD/PLM) and IP protection across partners","OEM audits and supplier security questionnaires","Heavy compute and storage demand for simulation and testing","Multiple plants and warehouses with uneven IT maturity"],
+ regs:["ais","certin","dpdp","iec"],
+ priority:["hpc","storage","soc","network-security","data-protection","hosted-erp","draas","ztna-sase","bas"],
+ q:{cloud:["Can CAE/simulation workloads burst to your cloud while CAD data stays protected?","Where is engineering data hosted, and can we keep it in India?"],
+    infra:["Can you size an HPC cluster for crash and CFD simulation, and run it hosted?","How do you handle storage for large PLM and test datasets?"],
+    security:["How does your SOC support our AIS-189 / R155 cybersecurity management obligations?","How do you protect CAD and design IP shared with suppliers?","Can you help us answer OEM supplier security assessments?"],
+    ops:["What happens to our production line if the ERP or MES goes down at 2 am?","How fast can you restore line-side systems after an incident?"],
+    ai:["Can AI help with quality inspection using our existing camera data?","Can supplier invoice and ASN processing be automated?"]},
+ starters:["Are your OEM customers asking for cybersecurity evidence or audits?","Where does engineering and simulation work run today, and how long do jobs take?","How do you protect design data shared with suppliers and partners?","What would a one-day ERP outage cost in missed dispatches?"],
+ watch:["Vehicle (in-car) cybersecurity products are specialised. Position Progression on enterprise, engineering, plant and SOC security, and involve specialists for vehicle-level questions.","Confirm whether the customer is an OEM or a supplier: obligations and buyers differ."],
+ src:["https://www.autocarpro.in/news/india-drafts-mandatory-cybersecurity-software-update-rules-for-connected-and-autonomous-vehicles-133260","https://www.tuvsud.com/en-in/industries/mobility-and-automotive/automotive-cybersecurity-ais-189-190-iso-21434"]},
+
+{id:"pharma", whynow:"Revised Schedule M now applies to all units, so data integrity and validated, recoverable systems are audit topics today.", name:"Pharmaceutical & Life Sciences",
+ summary:"Highly regulated manufacturers where data integrity, validated systems and audit readiness are as important as uptime. Export units answer to global regulators too.",
+ trends:["Revised Schedule M (GMP) now applies to all units, raising expectations on quality systems, data integrity and audit trails.","Shift from paper to computerised systems: MES, LIMS, eQMS and electronic batch records.","FDA's final Computer Software Assurance (CSA) guidance (Sept 2025) pushing risk-based validation over document-heavy CSV.","Growing use of validated cloud and SaaS for GxP systems, with supplier qualification.","Ransomware and IP theft risk around R&D and formulation data."],
+ pains:["Audit findings on data integrity, access control or audit trails","Validation effort every time infrastructure changes","Ageing servers running GxP applications","DR that has never been tested for validated systems","Protecting formulation and R&D IP"],
+ regs:["schedm","csa","certin","dpdp"],
+ priority:["progression-cloud","draas","backup","soc","data-protection","encryption-kms","hosted-erp","servers","endpoint"],
+ q:{cloud:["Is your cloud suitable for GxP workloads, and what documentation do you provide for qualification?","How are infrastructure changes controlled so our validated state isn't affected?"],
+    infra:["Can you provide IQ/OQ support documentation for infrastructure you deploy?","How do you handle time synchronisation and audit trails at the infrastructure layer?"],
+    security:["How do you support ALCOA+ data integrity requirements (access control, audit trails, backups)?","Can you monitor our lab and plant systems without affecting validated configurations?"],
+    ops:["How are backups and restores of GxP data tested and documented?","What change management process do you follow for systems in a validated environment?"],
+    ai:["Can AI be used in a GxP process, and what validation would it need?","Can we automate document review or deviation logging safely?"]},
+ starters:["Which systems are in your current validation scope: MES, LIMS, ERP, QMS?","Any recent audit observations on data integrity or computerised systems?","How much effort does revalidation take when infrastructure changes?","Has DR for your GxP systems been tested and documented?"],
+ watch:["Never claim a system is 'validated' or 'GxP certified'. Validation is the customer's responsibility; we provide qualification support and documentation.","Confirm with the solution owner which qualification documents (IQ/OQ templates, SOC reports, certifications) Progression can provide."],
+ src:["https://www.business-standard.com/health/small-pharma-companies-get-1-year-breather-to-implement-schedule-m-125021201111_1.html","https://www.pharmanow.live/regulatory-intelligence/future-of-computerized-systems-validation-csv"]},
+
+{id:"consumer", whynow:"Festive peaks, quick commerce growth and DPDP obligations from May 2027 make scalable, secure platforms urgent.", name:"Consumer Goods (FMCG / CPG)",
+ summary:"Brands selling through general trade, modern trade, e-commerce, quick commerce and D2C, with thin margins, fast product cycles and large distributor networks.",
+ trends:["FMCG companies are increasing investment in automation, analytics, AI-led demand forecasting, supply chain optimisation and quick-commerce infrastructure.","D2C and quick commerce reshaping distribution, with D2C attracting most FMCG acquisitions.","Multi-channel complexity: stock, pricing and promotions across very different channels.","Seasonal and festive peaks putting pressure on ERP, DMS and e-commerce platforms.","Personal data growth from D2C and loyalty programmes, bringing DPDP obligations."],
+ pains:["ERP and distributor management systems slowing at peak season","Many depots and distributors with limited IT support","Fragmented customer and sales data across channels","Online store and payment security for D2C","Cost pressure on IT spend"],
+ regs:["dpdp","pci","certin"],
+ priority:["hosted-erp","public-cloud","neon-cloud","rpa","ai-agents","ai-ml","data-protection","managed-it","backup"],
+ q:{cloud:["Can the platform scale for festive peaks without paying for peak capacity all year?","Can our D2C store and ERP run on the same cloud with predictable costs?"],
+    infra:["How do you support IT at depots and warehouses with no local IT staff?","Can our distributor portal stay fast across Tier-2 and Tier-3 towns?"],
+    security:["How do you protect consumer data from our D2C and loyalty programmes under DPDP?","Can you secure our online payment pages to PCI DSS v4.0 expectations?"],
+    ops:["What SLAs do you offer during festive season or promotion launches?","How quickly can you onboard a new depot or warehouse?"],
+    ai:["Can AI improve demand forecasting with our sales and distributor data?","Which order-to-cash or claims processes can be automated first?"]},
+ starters:["What happened to your systems during the last festive peak?","How many depots, warehouses and distributors does IT support?","Where does consumer data from D2C and loyalty programmes sit today?","Which manual processes slow down month-end or claims settlement?"],
+ watch:["Business leaders here often buy on cost and speed; lead with outcomes (peak performance, faster settlement) before architecture."],
+ src:["https://www.business-standard.com/industry/news/fmcg-industry-eyes-high-single-digit-volume-growth-in-2026-better-margins-125122200220_1.html","https://ibef.org/industry/fmcg-presentation"]},
+
+{id:"energy", whynow:"The CEA cybersecurity regulations come into force on 1 April 2027, leaving about 15 months to close OT security gaps.", name:"Energy & Utilities (Power, Oil & Gas, Renewables)",
+ summary:"Critical infrastructure with heavy OT, large-scale smart metering and renewable integration, and now mandatory cybersecurity regulation in the power sector.",
+ trends:["CEA Cyber Security in Power Sector Regulations 2026 notified 31 Jul 2026, in force from 1 Apr 2027, with the strictest controls on OT systems.","Smart meter rollout under RDSS: about 53 million consumer smart meters installed and communicating against a sanctioned target of about 196 million (June 2026).","India Energy Stack proposed as digital public infrastructure for interoperable, consent-based data exchange.","Renewable integration increasing the need for forecasting, analytics and grid flexibility.","Remote operation of power infrastructure from outside India being restricted."],
+ pains:["OT and SCADA networks connected to IT with weak segmentation","Massive data volumes from smart meters and sensors","Regulatory deadlines with limited in-house security staff","Data residency for operational data","Ageing control centre infrastructure and DR"],
+ regs:["cea","certin","dpdp","iec"],
+ priority:["soc","network-security","siem","datacenter","progression-cloud","draas","storage","rimm","bas"],
+ q:{cloud:["Is your cloud and data centre hosting in India, and can you meet CEA expectations on data storage?","Can smart meter (AMI/MDM) data platforms be hosted with you?"],
+    infra:["How do you size storage and compute for meter data that grows every 15 minutes?","Can you design control-centre infrastructure with geo-redundant DR?"],
+    security:["Does your SOC support OT protocols and power-sector reporting to CSIRT-Power and CERT-In?","How do you enforce IT/OT segmentation and isolation required by the new CEA regulations?","Is all monitoring and remote access operated from within India?"],
+    ops:["Can your NOC monitor substations and field infrastructure 24x7?","What is your incident response process, and how does it fit our CISO's obligations?"],
+    ai:["Can AI help with load forecasting or loss detection using meter data?","Which field-force or billing processes can be automated?"]},
+ starters:["How are you preparing for the CEA regulations coming into force in April 2027?","How are OT and IT networks separated today?","Where is smart meter and operational data hosted?","Who monitors OT security events, and from where?"],
+ watch:["Confirm that every proposed service (SOC, NOC, remote access, data storage) runs from India before answering residency questions.","Power-sector OT questions can be very specialised; bring an OT security specialist for deep dives."],
+ src:["https://powerline.net.in/expert-opinion/powering-change-new-regulations-bring-cybersecurity-to-the-forefront-of-grid-modernisation-12866588","https://indianinfrastructure.com/2026/07/03/modernising-distribution-policy-reforms-and-digitalisation-initiatives/","https://www.globalsources.com/sourcing-digest/india-power-sector-adopts-strict-cybersecurity-regulations-to-enhance-resilience/"]},
+
+{id:"bfsi", whynow:"New RBI 2026 directions and SEBI CSCRF put SOC coverage, DR testing and audit evidence under regulator scrutiny now.", name:"BFSI (Banks, NBFCs, Insurance, Capital Markets)",
+ summary:"The most regulated buyers. Every conversation touches regulatory compliance, outsourcing rules, data residency, resilience testing and audit evidence.",
+ trends:["RBI issued 2026 directions on cybersecurity, technology risk, resilience and assurance for NBFCs and AIFIs, including a dedicated Cyber SOC chapter.","SEBI's CSCRF now applies to regulated entities, with the compliance deadline extended to 31 Aug 2025 for most.","Outsourcing rules covering SOC outsourcing and cloud usage, with audit and inspection rights for the regulator.","CERT-In 6-hour incident reporting and 180-day log retention still apply.","BFSI GCCs and digital lending growth increasing cloud and API adoption."],
+ pains:["Regulatory audits and evidence collection","Vendor and outsourcing due diligence","DR drills and resilience testing requirements","SOC coverage and log retention costs","Legacy core systems alongside new digital channels"],
+ regs:["rbi","sebi","certin","dpdp"],
+ priority:["soc","siem","data-protection","encryption-kms","draas","bas","progression-cloud","ztna-sase","endpoint"],
+ q:{cloud:["Is your cloud empanelled or audited, and will you give RBI/SEBI audit and inspection rights?","Where exactly is our data stored, including backups and logs?"],
+    infra:["Can you support a near-DR and far-DR design?","How is our environment isolated from other tenants?"],
+    security:["How does your SOC map to RBI's Cyber SOC requirements or SEBI CSCRF?","Can you support 6-hour CERT-In reporting with evidence?","What SOC certifications and audit reports can you share?"],
+    ops:["How do you support regulator-mandated DR drills and documentation?","What happens to our data and logs if we exit the contract?"],
+    ai:["How do you govern AI agents that touch customer data?","Can document-heavy processes like KYC checks be automated safely?"]},
+ starters:["Which regulator frameworks apply to you: RBI, SEBI, IRDAI?","What came up in your last IT or cyber audit?","How is SOC coverage handled today, in-house or outsourced?","When was your last DR drill, and how did it go?"],
+ watch:["Do not claim specific certifications, empanelments or audit reports unless confirmed by the solution owner.","Contract and exit terms (data return, audit rights) matter as much as technology. Involve legal and compliance early."],
+ src:["https://www.rbi.org.in/Scripts/BS_ViewMasDirections.aspx?id=13597","https://www.taxmann.com/post/blog/sebi-extends-cscrf-deadline-for-regulated-entities","https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12967"]},
+
+{id:"retail", whynow:"PCI DSS v4.0 requirements are already mandatory, and DPDP obligations apply from May 2027.", name:"Retail & E-commerce",
+ summary:"Store chains and online retailers where POS uptime, omnichannel stock visibility, payments security and customer data drive IT priorities.",
+ trends:["Unified data, infrastructure and supply chain capabilities seen as the foundation for omnichannel and agentic commerce.","Omnichannel now a baseline expectation, not a differentiator.","PCI DSS v4.0 future-dated requirements mandatory since March 2025, including e-commerce payment page controls.","DPDP readiness a key theme for Indian retail leaders.","AI moving into everyday retail operations: forecasting, assortment, personalisation."],
+ pains:["POS or store network outages during peak hours","Inconsistent stock and pricing across stores and online","Payment and customer data security","Many stores with no local IT staff","Seasonal traffic spikes on e-commerce"],
+ regs:["pci","dpdp","certin"],
+ priority:["network","ztna-sase","network-security","public-cloud","neon-cloud","data-protection","soc","managed-it","ai-ml"],
+ q:{cloud:["Can our e-commerce platform autoscale for sale events with predictable costs?","Can POS and inventory sync in near real time across stores and online?"],
+    infra:["How do you design store networks so a link failure doesn't stop billing?","Can SD-WAN prioritise POS traffic over guest Wi-Fi?"],
+    security:["How do you help us meet PCI DSS v4.0, including payment page script controls?","How is customer data from loyalty programmes protected under DPDP?"],
+    ops:["Can you support hundreds of stores with remote monitoring and field engineers?","What are your SLAs for store outages?"],
+    ai:["Can AI improve replenishment and reduce stock-outs?","Can customer service queries be handled by AI agents?"]},
+ starters:["What happens to billing when a store loses connectivity?","How many stores and warehouses does IT support?","When was your last PCI DSS assessment, and what did it find?","How are online and store inventory kept in sync?"],
+ watch:["Store operations leaders measure everything in lost sales per hour. Translate uptime into revenue."],
+ src:["https://kpmg.com/in/en/insights/2026/08/key-insights-from-nrf-2026-retails-big-show-asia-pacific.html","https://blog.pcisecuritystandards.org/coffee-with-the-council-podcast-guidance-for-pci-dss-e-commerce-requirements-effective-after-31-march-2025","https://apparelresources.com/events-news/inside-rls-2026-technology-reshaping-indian-retail/"]},
+
+{id:"ites", whynow:"GCC expansion is at record levels, and parent companies expect global security standards from day one.", name:"IT / ITeS & Global Capability Centres (GCCs)",
+ summary:"Tech-savvy buyers, often GCCs of global companies, who expect global-standard security, fast scaling and strong SLAs, and who benchmark against hyperscalers.",
+ trends:["India hosts over 2,100 GCCs, which are shifting from back-office roles to AI-integrated centres.","GCC hiring projected at about 5.1 lakh jobs in 2026, led by BFSI/FinTech and technology centres.","Privacy engineering, threat detection, cloud security and compliance monitoring are major GCC growth areas.","State GCC policies, such as Haryana's 2026 policy, offering incentives for new centres.","Rapid onboarding of new teams and sites, often with global security standards to meet."],
+ pains:["Scaling infrastructure and seats quickly for new teams","Meeting parent-company security standards and audits","Client data protection and contractual security obligations","Hybrid work with secure remote access","24x7 operations across time zones"],
+ regs:["dpdp","certin"],
+ priority:["ztna-sase","soc","endpoint","data-protection","public-cloud","managed-it","offshore","network","itpa"],
+ q:{cloud:["How does your cloud compare with hyperscalers on scalability and services?","Can you support our parent company's landing zone and policies?"],
+    infra:["How fast can you set up infrastructure for a new floor or site?","Can you support a hybrid workforce with secure, fast access?"],
+    security:["Can your SOC integrate with our global SOC and SIEM?","How do you help us pass client and parent-company security audits?","Do you support ISO 27001 and SOC 2 evidence requirements?"],
+    ops:["What are your SLAs, and are they aligned to global time zones?","Can you co-manage with our global IT team?"],
+    ai:["Can IT onboarding and access requests be automated end to end?","How do you govern AI agents in an enterprise environment?"]},
+ starters:["Are you scaling teams or opening new sites this year?","Which global security standards must you meet locally?","How is remote and hybrid access secured today?","How do you work with your global IT and security teams?"],
+ watch:["GCC decisions are often made or approved by global headquarters. Ask early who signs off and what global standards apply."],
+ src:["https://analyticsindiamag.com/gcc/2026-the-year-indias-gccs-evolved-into-aiccs-and-shed-the-back-office-label-forever","https://www.businesstoday.in/amp/jobs/story/at-5-1-lakh-jobs-indias-global-capability-centre-hiring-boom-scales-new-peak-540328-2026-07-01","https://www.forvismazars.com/in/en/insights/market-insights/outlook-2026-global-capability-centres"]},
+
+{id:"healthcare", whynow:"Hospitals are prime ransomware targets, and patient data falls under DPDP obligations from May 2027.", name:"Healthcare (Hospitals & Diagnostics)",
+ summary:"Hospital chains and diagnostic networks where clinical systems must be always available and patient data is highly sensitive.",
+ trends:["Digital health records and interoperability initiatives increasing data exchange between providers.","Patient data now covered by DPDP obligations from May 2027.","Ransomware targeting hospitals because downtime affects patient care.","Connected medical devices adding unmanaged endpoints to hospital networks.","Growth of diagnostic chains and multi-city hospital groups needing central IT."],
+ pains:["HIS, PACS and LIS downtime affecting patient care","Large and fast-growing imaging (PACS) storage","Unmanaged medical devices on the network","Patient data privacy and access control","Lean IT teams across multiple hospitals"],
+ regs:["dpdp","certin"],
+ priority:["storage","backup","draas","soc","network-security","data-protection","progression-cloud","managed-it","endpoint"],
+ q:{cloud:["Can HIS and PACS be hosted with you, with fast image access at every hospital?","Where is patient data stored, and who can access it?"],
+    infra:["How do you size storage for imaging that grows every year?","Can the network keep clinical systems separate from guest and device traffic?"],
+    security:["How do you protect medical devices that can't run security agents?","How do you detect and contain ransomware before it reaches clinical systems?"],
+    ops:["What is the recovery time for HIS after an outage?","Do you provide 24x7 support aligned to hospital operations?"],
+    ai:["Can AI help with appointment scheduling or patient queries?","Can billing and insurance claim processing be automated?"]},
+ starters:["What happens in the wards if HIS goes down?","How fast is imaging storage growing each year?","How are medical devices connected and secured?","How is patient data access controlled and audited?"],
+ watch:["Avoid clinical claims. Focus on availability, data protection and recovery of the IT systems that support care."],
+ src:["https://www.barandbench.com/law-firms/view-point/meity-notifies-final-digital-personal-data-protection-rules-2025"]}
+];
+
+const BUCKET = {cloud:"cloud",neon:"cloud",modern:"infra",security:"security",managed:"ops",portfolio:"ops",emerging:"ai",ai:"ai"};
+const BUCKET_NAME = {cloud:"Cloud & hosting",infra:"Infrastructure",security:"Security & compliance",ops:"Operations & resilience",ai:"Automation & AI"};
+
+/* =========================================================
+   PERSONAS: who is in the room
+   tags: which Q&A tags matter most to them
+   ========================================================= */
+const PERSONAS = [
+ {id:"cio", name:"CIO / IT Head", cares:"Reliability, predictable cost, team bandwidth and fit with the IT roadmap.", lead:"Lead with outcomes, TCO and how operations will be run day to day.", avoid:"Avoid deep product detail that doesn't connect to a business outcome.", tags:["Operations","Commercial"]},
+ {id:"ciso", name:"CISO / Security Head", cares:"Risk reduction, detection and response, compliance evidence and audit readiness.", lead:"Lead with controls mapped to their regulations, the incident process and the evidence you provide.", avoid:"Avoid vague claims like 'fully secure' or unconfirmed certifications.", tags:["Security","Compliance"]},
+ {id:"infra", name:"IT Infra / Network team", cares:"Architecture, integration, migration effort and day-2 operations.", lead:"Lead with architecture, migration approach, tooling and runbooks.", avoid:"Avoid overselling. Be precise and say when you will confirm something.", tags:["Technical","Operations"]},
+ {id:"cfo", name:"CFO / Finance", cares:"Cost, capex vs opex, payback and commercial risk.", lead:"Lead with a TCO comparison and predictable pricing.", avoid:"Avoid technical detail unless asked.", tags:["Commercial"]},
+ {id:"ops", name:"Plant / Operations head", cares:"Uptime, safety and minimal disruption to production or service.", lead:"Lead with downtime avoided and phased, low-risk rollout.", avoid:"Avoid anything that sounds like touching production systems without their approval.", tags:["Operations"]},
+ {id:"proc", name:"Procurement / Legal", cares:"Scope, SLAs, exit terms, data handling and compliance clauses.", lead:"Lead with clear scope, SLA structure and exit / data return terms.", avoid:"Avoid committing to terms not yet confirmed by the solution owner.", tags:["Commercial","Compliance"]},
+ {id:"biz", name:"Business / Function head", cares:"Process outcomes, time saved and user adoption.", lead:"Lead with the use case outcome and a quick pilot.", avoid:"Avoid infrastructure jargon.", tags:["Commercial","Operations"]}
+];
+
+/* =========================================================
+   SOLUTIONS: technical briefings for pre-sales
+   qa: [question, model answer, tag]   tags: Technical, Security, Compliance, Commercial, Operations
+   ========================================================= */
+const SOL = [
+/* ---------------- CLOUD ---------------- */
+{id:"progression-cloud", cat:"cloud", name:"Progression Cloud (Managed Private Cloud)",
+ what:"A single-tenant managed private cloud on dedicated infrastructure in Progression's Tier-III+ data centres in India, operated 24x7 by Progression. Suited to steady, business-critical workloads such as ERP, databases and core applications.",
+ arch:["Dedicated compute clusters (hypervisor layer with HA clustering)","Dedicated or logically isolated storage with replication","Network segmentation, firewalls and secure connectivity (MPLS, IPsec VPN, private links)","Backup and DR integrated as services","24x7 monitoring, patching and management by Progression"],
+ deploy:"Hosted in Progression's Tier-III+ data centres; can extend to hybrid with on-prem or public cloud.",
+ sizing:["Number of VMs with vCPU, RAM and storage per VM","Peak vs average utilisation and growth over 3 years","Storage performance needs (IOPS, latency) for databases","Connectivity: sites, bandwidth, latency tolerance","Backup retention and DR RPO/RTO targets"],
+ qa:[["How is our environment isolated from other customers?","Progression Cloud uses dedicated infrastructure for each customer, so compute is not shared. Networks are segmented per customer and protected by firewalls. Confirm the exact isolation model (dedicated vs logically isolated storage) for the proposed design with the solution architect.","Security"],
+  ["What availability can you commit to?","Availability is delivered through HA clustering, redundant components and automated failover, backed by an SLA. State the SLA figure only from the approved proposal for this customer's design.","Technical"],
+  ["How do we migrate, and how much downtime will there be?","We start with discovery and dependency mapping, then migrate in waves using replication-based tools so cutover windows are short. Critical systems are typically moved in a planned weekend window with a tested fallback.","Operations"],
+  ["Who has admin access, and how is it controlled?","Access is role-based with named accounts, MFA and full logging. The customer retains control over application and data access, and approves changes through an agreed change process.","Security"],
+  ["How is pricing structured compared with public cloud?","Pricing is a predictable monthly fee for dedicated capacity, management and agreed services, without per-request or egress surprises. For steady workloads this is often lower over three years; build a like-for-like TCO comparison for the customer.","Commercial"]],
+ concerns:[["Vendor lock-in","Standard hypervisor and VM formats; documented exit and data return process in the contract."],["Capacity limits as we grow","Capacity planning reviews each quarter; additional nodes can be added; burst to public cloud where suitable."],["Loss of control","Customer keeps admin over applications and data, approves changes and receives full reporting."]],
+ discover:["Which workloads are candidates, and what are their dependencies?","What are the current pain points: cost, performance, refresh, compliance?","What are the RPO/RTO expectations per application?","Any data residency or regulatory requirements?"],
+ show:"Whiteboard the customer's current estate on one side and the target Progression Cloud design on the other, showing connectivity, backup and DR paths."},
+
+{id:"public-cloud", cat:"cloud", name:"Public Cloud (AWS) Management",
+ what:"Managed services for customers on AWS (and other public clouds): architecture, governance, cost optimisation, security posture and 24/7 operations, delivered by cloud-certified engineers.",
+ arch:["Landing zone and account structure (organisations, guardrails)","Identity and access management with least privilege","Cost management: tagging, budgets, right-sizing, reservations/savings plans","Monitoring and alerting integrated with Progression NOC/SOC","Backup, DR and security services configured per workload"],
+ deploy:"Customer's own cloud accounts, managed by Progression; can connect to Progression Cloud or on-prem for hybrid.",
+ sizing:["Number of accounts, regions and workloads","Current monthly spend and growth","Required support hours and response times","Compliance frameworks to align with","Existing tooling (monitoring, ITSM, SIEM)"],
+ qa:[["Will you need full admin access to our cloud accounts?","No. We use role-based, least-privilege access with MFA, scoped to the agreed services, and all actions are logged. Customers keep root/owner control.","Security"],
+  ["How much can you save on our cloud bill?","Savings depend on the environment. Typical levers are right-sizing, removing idle resources, storage tiering and commitment discounts. We quantify this from a usage review rather than promising a figure upfront.","Commercial"],
+  ["Do you support multi-cloud?","Our core partnership is AWS. For other clouds, confirm scope with the solution owner before committing.","Technical"],
+  ["How do you handle security posture?","We baseline the environment against recognised benchmarks, fix misconfigurations, enforce policies and feed alerts into our 24/7 SOC.","Security"],
+  ["What happens if we want to take operations back in-house?","We document the environment and runbooks and provide a transition plan. Access is removed at exit, and the accounts remain yours throughout.","Operations"]],
+ concerns:[["Losing visibility to an MSP","Shared dashboards, monthly reviews and full activity logs."],["Unclear savings","Usage review with quantified recommendations before commitment."],["Duplicate tooling","Integrate with existing monitoring and ITSM where possible."]],
+ discover:["How many accounts and workloads, and who owns them?","What is the current spend trend?","Which teams deploy resources, and how is it governed?","What compliance or audit requirements apply to the cloud?"],
+ show:"Walk through a sample monthly cost and posture report: savings found, risks fixed, actions pending."},
+
+{id:"hosted-erp", cat:"cloud", name:"Hosted ERP & SAP Hosting",
+ what:"Hosting and infrastructure management for ERP and SAP/SAP HANA on SAP-ready infrastructure in Tier-III+ data centres, with backup, DR and security built in and a 99.99% availability SLA.",
+ arch:["SAP-ready compute sized for memory-intensive HANA workloads","High-performance storage with snapshots and replication","Application and database tiers separated by network segmentation","Backup with SAP-aware integration and DR replication","24x7 infrastructure monitoring and management; SAP Basis by agreement"],
+ deploy:"Progression data centres (Progression Cloud) with optional DR site; hybrid connectivity to plants and offices.",
+ sizing:["SAP landscape: PRD, QA, DEV and sizing reports (SAPS, HANA memory)","Database size and growth","Number of users and concurrent sessions","Peak periods (month-end, year-end)","RPO/RTO for production"],
+ qa:[["Is your infrastructure certified for SAP HANA?","Confirm the specific SAP certification status of the proposed hardware and hosting with the solution owner before stating it.","Compliance"],
+  ["Do you provide SAP Basis support or only infrastructure?","Infrastructure management is standard. Basis support can be included or delivered with the customer's SAP partner; agree the RACI upfront.","Operations"],
+  ["How do you handle month-end performance peaks?","We size for peak, monitor performance trends and scale resources ahead of known peaks. Performance baselines are agreed during onboarding.","Technical"],
+  ["What does the 99.99% SLA cover?","It covers infrastructure availability as defined in the contract. Confirm inclusions, exclusions and service credits from the approved SLA document.","Commercial"],
+  ["How is migration from on-prem or Oracle to HANA handled?","We plan with the customer's SAP partner: system copy or migration approach, test cycles, mock runs and a planned cutover window with fallback.","Operations"]],
+ concerns:[["Performance after moving off-site","Performance testing and network design (latency, bandwidth) before cutover."],["Responsibility gaps between partners","Clear RACI between Progression, SAP partner and customer IT."],["Migration risk","Mock migrations and rollback plan."]],
+ discover:["What SAP version and database, and any S/4HANA plans?","Who provides SAP functional and Basis support?","What are the performance pain points?","When is the next hardware refresh or upgrade?"],
+ show:"Draw the three-tier SAP landscape (PRD/QA/DEV) with DR replication and connectivity to sites."},
+
+{id:"datacenter", cat:"cloud", name:"Datacenter Solutions (Tier-III+)",
+ what:"Colocation and managed hosting in Progression's Tier-III+ data centres, with redundant power, cooling and network, physical security and 24/7 monitoring.",
+ arch:["Rack space with redundant power feeds and UPS","Precision cooling and environmental monitoring","Carrier-neutral connectivity options","Physical security: access control, CCTV, visitor management","Remote hands and managed services on request"],
+ deploy:"Progression data centres; customer-owned or Progression-provided equipment.",
+ sizing:["Number of racks or rack units","Power per rack (kW)","Connectivity and cross-connects","Remote hands requirements","Growth plans"],
+ qa:[["What does Tier-III mean in practice?","Tier-III design means components are redundant and concurrently maintainable, so maintenance can happen without shutting down IT. Confirm certification details for the specific facility with the solution owner.","Technical"],
+  ["What power density per rack can you support?","Depends on the facility and cooling design. Collect the customer's kW per rack and confirm availability with the data centre team.","Technical"],
+  ["Who can access our equipment?","Only authorised personnel, through access control with logging, CCTV and escorted visits. Customer access lists are maintained and audited.","Security"],
+  ["Can we start with colocation and move to managed later?","Yes. Many customers start with colocation and add managed services, private cloud or DR over time.","Commercial"],
+  ["What connectivity options are available?","Multiple carriers and cross-connect options. Confirm current carrier availability at the facility.","Technical"]],
+ concerns:[["Distance from our offices","Remote hands and monitoring reduce the need to visit."],["Migration downtime","Planned physical move or phased migration with temporary replication."],["Hidden costs","Clear pricing for space, power, cross-connects and remote hands."]],
+ discover:["How many racks and what power load today?","What drives the move: risk, space, audit, cost?","Connectivity requirements and current carriers?","Any compliance needs for physical security?"],
+ show:"Share facility specifications and offer a site visit."},
+
+{id:"cloud-transformation", cat:"cloud", name:"Cloud Transformation & Migration",
+ what:"Assessment, planning, migration and post-migration operations for moving workloads to private, public or hybrid cloud.",
+ arch:["Discovery and dependency mapping","Target architecture and landing zone design","Migration factory: waves, tooling, testing","Cutover and hypercare","Ongoing management and cost optimisation"],
+ deploy:"Progression Cloud, public cloud (AWS), Neon Cloud or hybrid, based on workload fit.",
+ sizing:["Number of applications and servers","Application criticality and dependencies","Data volumes to migrate","Acceptable downtime windows","Target timeline"],
+ qa:[["How do you decide which workloads go where?","Each workload is assessed on performance, cost, compliance and dependencies. Steady, critical workloads often fit private cloud; variable or cloud-native workloads fit public cloud.","Technical"],
+  ["How long will migration take?","It depends on the number of applications and their complexity. The assessment produces a wave plan with timelines.","Operations"],
+  ["How do you minimise downtime?","Replication-based migration, pre-cutover testing and planned cutover windows with rollback.","Operations"],
+  ["Do we need to re-architect applications?","Not always. Most start with rehost or replatform; refactoring is recommended only where it adds clear value.","Technical"],
+  ["What happens after migration?","Progression can manage and optimise the environment, or hand over with documentation and training.","Commercial"]],
+ concerns:[["Cost overruns","Fixed-scope assessment, then priced waves."],["Application breakage","Dependency mapping and testing per wave."],["Skills gap after migration","Managed services or training and handover."]],
+ discover:["What is driving the move?","Which applications are in scope first?","Any prior migration attempts?","Who will operate the environment afterwards?"],
+ show:"Show a sample wave plan and assessment report."},
+
+/* ---------------- MANAGED IT ---------------- */
+{id:"managed-it", cat:"managed", name:"Managed IT Services",
+ what:"End-to-end operational management of IT across cloud, on-prem and hybrid: 24x7 helpdesk, monitoring, patching, configuration and lifecycle management under SLAs.",
+ arch:["Service desk with ITSM platform and SLAs","Remote monitoring and management tools","Patch and configuration management","On-site support where required","Reporting and governance reviews"],
+ deploy:"Delivered remotely from Progression's operations centre, with on-site resources as agreed.",
+ sizing:["Number of users, devices and servers","Locations and on-site needs","Support hours and SLA levels","Current ticket volumes and categories","Tools in use (ITSM, monitoring)"],
+ qa:[["What SLAs do you offer?","Response and resolution SLAs by priority, agreed in the contract. Use the approved SLA matrix for this customer.","Commercial"],
+  ["Will you use our ITSM tool or yours?","Either. We can work in the customer's ITSM or provide ours; integration is scoped during onboarding.","Technical"],
+  ["How do you handle transition from our current provider?","Structured transition: knowledge transfer, shadowing, reverse shadowing, then go-live with hypercare.","Operations"],
+  ["How do you measure service quality?","SLA performance, CSAT, backlog and repeat incidents, reviewed in monthly and quarterly governance meetings.","Operations"],
+  ["Can we start with only part of our IT?","Yes. Many customers start with helpdesk or server management and expand.","Commercial"]],
+ concerns:[["Losing institutional knowledge","Documented runbooks and knowledge base built during transition."],["Slow response","SLA-backed priorities and escalation matrix."],["Hidden costs","Clear scope with defined in-scope and out-of-scope services."]],
+ discover:["What is in scope: users, servers, network, cloud?","What are the current pain points?","What does success look like in 6 months?","Who manages vendors today?"],
+ show:"Share a sample monthly service report and governance pack."},
+
+{id:"sap-integration", cat:"managed", name:"SAP / SAP HANA Integration",
+ what:"Integration of SAP and SAP HANA with surrounding business systems for faster, real-time analytics, on HANA-tuned infrastructure.",
+ arch:["Integration layer between SAP and non-SAP systems","HANA-tuned compute and storage","Data replication for analytics","Monitoring of interfaces and jobs","Managed on-prem or in Progression Cloud"],
+ deploy:"On-prem, Progression Cloud or hybrid.",
+ sizing:["SAP modules and versions","Systems to integrate and data volumes","Reporting latency needs","Interface counts and frequency","HANA memory and growth"],
+ qa:[["Which integration tools do you use?","Tool choice depends on the landscape and the customer's SAP partner standards. Confirm the approach with the solution architect.","Technical"],
+  ["Will integration affect SAP performance?","Integration is designed to minimise load on production, using replication and scheduled jobs where appropriate, and tested before go-live.","Technical"],
+  ["Who supports interfaces after go-live?","Interface monitoring can be part of managed services, with clear ownership between Progression and the SAP partner.","Operations"],
+  ["Can this help before we move to S/4HANA?","Yes. Integration and data work can be designed to carry forward into an S/4HANA landscape.","Technical"],
+  ["How long does a typical integration take?","Depends on the number of systems and complexity; an assessment gives a timeline.","Commercial"]],
+ concerns:[["Overlap with SAP partner","Clear RACI and joint planning."],["Data quality","Data profiling and cleansing in scope."],["Performance impact","Load testing and off-peak scheduling."]],
+ discover:["Which reports take longest, and why?","Which systems sit outside SAP?","HANA or S/4HANA plans?","Who owns SAP support today?"],
+ show:"Draw current data flows vs the integrated target state."},
+
+{id:"facility-management", cat:"managed", name:"IT Facility Management Services",
+ what:"Resident engineers and on-site IT support across offices and plants, backed by a central operations team, with defined SLAs.",
+ arch:["Resident engineers at customer sites","Central service desk and escalation","Asset management and preventive maintenance","Vendor and warranty coordination","Reporting and governance"],
+ deploy:"On-site at customer locations, with remote backing.",
+ sizing:["Number of sites and users per site","Support hours and shifts","Scope: desktop, network, AV, printers","Asset counts","SLA expectations"],
+ qa:[["How do you handle leave and attrition?","Backup engineers and a bench model ensure continuity; replacement timelines are defined in the contract.","Operations"],
+  ["Are engineers your employees?","Confirm the staffing model for the proposal with the delivery team.","Commercial"],
+  ["How is performance tracked?","Ticket SLAs, preventive maintenance completion, asset accuracy and CSAT.","Operations"],
+  ["Can you cover multiple cities?","Yes, subject to coverage confirmation for each location.","Operations"],
+  ["Do you manage third-party vendors?","Yes. Vendor coordination and warranty calls can be in scope.","Operations"]],
+ concerns:[["Skill quality","Defined skill profiles, training and certification."],["Continuity","Backup cover and documented processes."],["Cost vs in-house","Total cost comparison including hiring, attrition and management time."]],
+ discover:["How many sites and users?","Current model and pain points?","Expected response times?","Expansion plans?"],
+ show:"Share a sample site staffing model and SLA table."},
+
+{id:"offshore", cat:"managed", name:"Offshore IT Services",
+ what:"Remote infrastructure, cloud and security operations delivered from India, including 24x7 NOC and helpdesk across time zones.",
+ arch:["Delivery centre with 24x7 shifts","NOC, helpdesk and security operations","Secure remote access into customer environments","ITSM integration and reporting","Governance aligned to customer processes"],
+ deploy:"Delivered from India into the customer's environments.",
+ sizing:["Functions in scope","Hours and time zones","Ticket volumes","Technologies supported","Security and compliance needs"],
+ qa:[["How do you secure remote access?","Access through approved, MFA-protected connections with least privilege and session logging, following the customer's security policies.","Security"],
+  ["Can you comply with our data residency rules?","We work within the customer's controls; confirm whether any regulation restricts offshore access before scoping.","Compliance"],
+  ["How do you handle knowledge transfer?","Structured transition with documentation, shadowing and runbooks.","Operations"],
+  ["What certifications do your engineers hold?","Engineers are certified across HPE, AWS, Nutanix, Fortinet, Zscaler and Veeam technologies; share role-specific certifications from the delivery team.","Technical"],
+  ["How do we start small?","A pilot on one function with clear SLAs and exit criteria.","Commercial"]],
+ concerns:[["Quality","Pilot with measurable SLAs."],["Communication","Overlap hours and named service managers."],["Security","Customer-controlled access and audit trails."]],
+ discover:["Which functions are hardest to staff?","Hours and regions to cover?","Any restrictions on offshore access?","How will success be measured?"],
+ show:"Present a pilot plan with timeline and SLAs."},
+
+/* ---------------- IT MODERNIZATION ---------------- */
+{id:"hpc", cat:"modern", name:"High-Performance Compute",
+ what:"Design and deployment of HPC clusters on HPE platforms for simulation, analytics and AI, with matched storage and networking, on-prem, hosted or hybrid.",
+ arch:["Compute nodes (CPU and optional GPU)","High-speed interconnect","Parallel or high-throughput storage","Job scheduler and cluster management","Monitoring and managed operations"],
+ deploy:"On-prem, Progression data centres or hybrid.",
+ sizing:["Applications and licensing model","Job sizes and run times","Number of users and concurrency","Data volumes and storage throughput","GPU requirements"],
+ qa:[["How much faster will our jobs run?","Depends on the application and current hardware. We benchmark representative jobs to estimate gains.","Technical"],
+  ["CPU or GPU?","Depends on whether the applications are GPU-accelerated. Review application support before recommending.","Technical"],
+  ["Can we host it instead of buying?","Yes. Hosting in Progression data centres avoids facility upgrades for power and cooling.","Commercial"],
+  ["How is the cluster managed?","Scheduler configuration, monitoring, patching and user support can be managed by Progression.","Operations"],
+  ["How does licensing affect design?","Many engineering applications are licensed per core; design balances performance with licence costs.","Commercial"]],
+ concerns:[["Power and cooling at our site","Host in Progression data centres."],["Under-utilisation","Size from real job data; hybrid burst options."],["Skills to run HPC","Managed operations."]],
+ discover:["Which applications and how are they licensed?","Where do users wait the longest?","Current hardware and age?","Any AI/GPU plans?"],
+ show:"Share a reference architecture and propose a benchmark."},
+
+{id:"servers", cat:"modern", name:"Enterprise Server Solutions",
+ what:"Assessment-led server refresh and consolidation on HPE platforms, with deployment, migration and managed support.",
+ arch:["Utilisation assessment","Right-sized HPE servers","Virtualisation layer","Migration tooling","Lifecycle and support management"],
+ deploy:"Customer data centre, colocation or Progression data centres.",
+ sizing:["Current server inventory and age","Utilisation data (CPU, RAM, storage)","Applications and licensing","Growth plans","Support and warranty status"],
+ qa:[["How much can we consolidate?","Depends on utilisation; assessments often show significant headroom. One client consolidated 350 servers to 50.","Technical"],
+  ["Will consolidation affect performance?","Sizing is based on measured peaks with headroom, and performance is validated after migration.","Technical"],
+  ["What about software licensing?","Fewer, denser servers can change licensing costs; we review licence impact as part of the design.","Commercial"],
+  ["How long does migration take?","Phased by application; timeline comes from the assessment.","Operations"],
+  ["Do you provide ongoing support?","Yes, lifecycle and managed support options are available.","Operations"]],
+ concerns:[["Downtime","Phased migration with rollback."],["Licence surprises","Licence review in the design."],["Wrong sizing","Measured data over a representative period."]],
+ discover:["Server count, age and support status?","Utilisation data available?","Virtualisation platform?","Budget timing?"],
+ show:"Share a sample consolidation report."},
+
+{id:"storage", cat:"modern", name:"Scalable Storage Systems",
+ what:"Highly available, scalable storage for performance-critical applications, with tiering and integration with backup, DR and cloud, on HPE and Nutanix platforms.",
+ arch:["Primary storage (flash or hybrid)","Redundant controllers and paths","Tiering and archive","Snapshots and replication","Backup and cloud integration"],
+ deploy:"On-prem, Progression data centres or hybrid.",
+ sizing:["Capacity today and growth","Performance (IOPS, throughput, latency)","Workload types","Data protection needs","Retention and archive requirements"],
+ qa:[["Block, file or object?","Depends on workloads: block for databases and VMs, file for shares, object for archives and backups.","Technical"],
+  ["How do you avoid a single point of failure?","Redundant controllers, paths, power and replication.","Technical"],
+  ["Can we tier to cloud?","Yes, where suitable for archive or backup data.","Technical"],
+  ["How does migration from the old array work?","Online or phased migration with minimal downtime, planned per workload.","Operations"],
+  ["What about ransomware protection?","Immutable snapshots and integration with immutable backups.","Security"]],
+ concerns:[["Migration risk","Phased, tested migration."],["Cost","Tiering puts cold data on cheaper storage."],["Performance","Sized from measured workload data."]],
+ discover:["Capacity, growth and performance pain points?","Workloads on the storage?","Support end dates?","Backup and DR approach?"],
+ show:"Show tiering design and data protection flow."},
+
+{id:"virtualization", cat:"modern", name:"Virtualization",
+ what:"Design, migration and management of server, desktop and network virtualisation, including Nutanix hyperconverged infrastructure.",
+ arch:["Hypervisor and management plane","Hyperconverged or traditional storage","Virtual networking","Backup and DR integration","Monitoring and lifecycle"],
+ deploy:"On-prem, Progression data centres or hybrid.",
+ sizing:["VM count and resources","Host count and age","Licensing model and renewal date","Storage and performance","VDI requirements"],
+ qa:[["Why consider hyperconverged infrastructure?","HCI combines compute and storage, simplifying management and scaling in building blocks.","Technical"],
+  ["How do we migrate VMs between platforms?","Using migration tools with testing and phased cutover.","Operations"],
+  ["Will our backup tools still work?","Check compatibility of the backup platform with the target hypervisor during design.","Technical"],
+  ["What about licensing cost?","Compare total cost including licences, hardware and support before deciding.","Commercial"],
+  ["Can our team manage the new platform?","Training and co-management during transition.","Operations"]],
+ concerns:[["Migration disruption","Phased migration with rollback."],["Skills","Training and co-management."],["Tool compatibility","Compatibility checks in design."]],
+ discover:["Current platform and licensing status?","VM count and growth?","Pain points?","Renewal date?"],
+ show:"Share a stay-versus-move comparison template."},
+
+{id:"network", cat:"modern", name:"Integrated Network Solutions",
+ what:"Design and management of LAN, WAN and SD-WAN with secure branch connectivity (Fortinet) and 24/7 NOC monitoring.",
+ arch:["Campus LAN and Wi-Fi","WAN and SD-WAN with application-aware routing","Secure branch firewalls","Cloud and data centre connectivity","NOC monitoring"],
+ deploy:"Customer sites, data centres and cloud.",
+ sizing:["Number of sites and users","Bandwidth and links per site","Critical applications","Wi-Fi coverage needs","Existing equipment"],
+ qa:[["What does SD-WAN change for us?","It uses multiple links intelligently, prioritising critical applications and failing over automatically.","Technical"],
+  ["Can we keep our existing ISP links?","Usually yes; SD-WAN works across different carriers.","Technical"],
+  ["How is the network monitored?","24/7 NOC monitoring with alerting and escalation.","Operations"],
+  ["How is security handled at branches?","Integrated next-generation firewalls at each site, managed centrally.","Security"],
+  ["What is the rollout approach?","Pilot sites, then phased rollout.","Operations"]],
+ concerns:[["Outages during rollout","Pilot and phased cutovers out of hours."],["Complexity","Managed service with central visibility."],["Cost","Link optimisation can offset costs."]],
+ discover:["Sites, links and pain points?","Critical apps?","Contract renewals?","Monitoring today?"],
+ show:"Draw hub-and-spoke vs SD-WAN topology."},
+
+/* ---------------- CYBERSECURITY ---------------- */
+{id:"soc", cat:"security", name:"Progression SOC (24/7 Managed SOC)",
+ what:"24/7 threat detection and incident response by AI-augmented, certified analysts across cloud, network and endpoints, working with the customer's existing tools.",
+ arch:["Log and telemetry collection from sources","SIEM correlation and detection content","Analyst tiers (L1/L2/L3) and threat hunting","Incident response playbooks and escalation","Reporting and compliance dashboards"],
+ deploy:"Delivered from Progression's SOC; uses customer's SIEM or Progression's platform.",
+ sizing:["Log sources and volume (EPS/GB per day)","Number of users, endpoints, servers","Compliance requirements","Response expectations (monitor only vs respond)","Retention period"],
+ qa:[["What is your mean time to detect and respond?","Share only SLA-backed or measured figures approved for this proposal. Explain how severity drives response times.","Operations"],
+  ["Do you take action or only alert us?","Both models are possible. Define in the runbook which actions the SOC can take (e.g. isolate a host) and which need approval.","Operations"],
+  ["Can you use our existing SIEM?","Yes, we can work with existing SIEM and security tools; confirm supported platforms with the SOC team.","Technical"],
+  ["How does this help with CERT-In 6-hour reporting?","The SOC detects and triages incidents quickly and provides the information needed for reporting, with logs retained to meet the 180-day requirement where in scope.","Compliance"],
+  ["Where is the SOC located, and who sees our data?","Confirm SOC location and data handling with the SOC team. Access is role-based and logged.","Security"]],
+ concerns:[["Alert fatigue","Tuning during onboarding and ongoing use-case reviews."],["Data leaving our environment","Collect only needed logs; define data handling and retention."],["Unclear responsibilities","RACI and approved response playbooks."]],
+ discover:["Current monitoring coverage and gaps?","Log sources and volumes?","Who responds out of hours?","Regulatory requirements?"],
+ show:"Walk through an incident lifecycle from alert to closure, with a sample report."},
+
+{id:"network-security", cat:"security", name:"Network Security (NGFW & NOC/SOC)",
+ what:"Design, deployment and management of next-generation firewalls (Fortinet), secure SD-WAN and 24/7 monitoring combining NOC and SOC.",
+ arch:["Perimeter and internal segmentation firewalls","IPS, web filtering, application control","Secure SD-WAN","Central management and logging","SOC integration"],
+ deploy:"Customer sites, data centres and cloud.",
+ sizing:["Sites and throughput per site","Security features needed","Users and segments","High availability needs","Log retention"],
+ qa:[["How do you size firewalls?","Based on throughput with security features enabled, not just raw firewall throughput.","Technical"],
+  ["How often are rules reviewed?","Rule reviews are scheduled and also triggered by changes; unused and risky rules are cleaned up.","Operations"],
+  ["Can you segment our internal network?","Yes, internal segmentation reduces lateral movement and supports IT/OT separation.","Security"],
+  ["How are firmware updates handled?","Planned updates with testing and maintenance windows.","Operations"],
+  ["Can you manage non-Fortinet firewalls?","Confirm supported vendors with the delivery team.","Technical"]],
+ concerns:[["Downtime during changes","HA pairs and planned windows."],["Rule sprawl","Scheduled reviews."],["Performance with inspection on","Correct sizing."]],
+ discover:["Firewall estate and age?","Segmentation today?","Last rule review?","Monitoring?"],
+ show:"Show a sample firewall health check report."},
+
+{id:"cloud-security", cat:"security", name:"Cloud Security",
+ what:"Unified security across public, private and hybrid cloud: posture management, identity and access, policy enforcement and SOC monitoring.",
+ arch:["Cloud posture management","Identity and access controls","Workload and network protection","Logging into SIEM/SOC","Compliance reporting"],
+ deploy:"Across customer cloud accounts and Progression Cloud.",
+ sizing:["Clouds and accounts","Workloads","Identity sources","Compliance frameworks","Existing tools"],
+ qa:[["Isn't security the cloud provider's job?","Under shared responsibility, the provider secures the platform; customers secure configuration, identity and data.","Security"],
+  ["What do you check in a posture review?","Misconfigurations, public exposure, excessive permissions, logging gaps and encryption settings.","Technical"],
+  ["How do you handle identity?","Least privilege, MFA, privileged access controls and regular reviews.","Security"],
+  ["Can you cover SaaS?","Confirm SaaS coverage scope with the solution owner.","Technical"],
+  ["How does this tie into compliance?","Findings mapped to frameworks and reported for audits.","Compliance"]],
+ concerns:[["Tool sprawl","Use native tools where possible."],["Disrupting developers","Guardrails rather than blockers."],["Ownership","Clear RACI."]],
+ discover:["Clouds and accounts?","Who manages identity?","Audits coming?","Incidents?"],
+ show:"Share a sample posture review summary."},
+
+{id:"data-protection", cat:"security", name:"Data Protection (DLP, DRM, IRM)",
+ what:"Data discovery and classification, DLP across channels, and rights management so files stay protected when shared.",
+ arch:["Discovery and classification","Endpoint, network, email and cloud DLP","DRM/IRM for documents","Policy management and incident workflow","Reporting"],
+ deploy:"Across endpoints, email, web, cloud apps.",
+ sizing:["Users and endpoints","Channels to cover","Data types and regulations","Existing licences (e.g. Microsoft 365)","Sharing with partners"],
+ qa:[["Will DLP block our users from working?","We start in monitor mode, tune policies with business teams, then enforce gradually.","Operations"],
+  ["How does this help with DPDP?","Discovery shows where personal data lives; DLP and encryption support security safeguards and breach prevention ahead of May 2027 obligations.","Compliance"],
+  ["Can we use our existing Microsoft licences?","Often yes; we assess existing capabilities first.","Commercial"],
+  ["How does DRM work with external partners?","Files carry protection and permissions that travel with them; access can be revoked.","Technical"],
+  ["How are DLP incidents handled?","Defined workflow: alert, review, user notification, escalation.","Operations"]],
+ concerns:[["False positives","Tuning in monitor mode."],["User privacy","Clear policies and role-based access to incidents."],["Complexity","Phased rollout by data type."]],
+ discover:["Where is sensitive data?","Main leakage channels?","DPDP readiness?","Existing tools?"],
+ show:"Show a discovery dashboard and policy rollout plan."},
+
+{id:"endpoint", cat:"security", name:"Endpoint Protection",
+ what:"Modern EDR deployment and tuning with 24/7 SOC monitoring and patch/configuration management.",
+ arch:["EDR agents on endpoints and servers","Central console and policies","SOC monitoring and response","Patch and configuration management","Reporting"],
+ deploy:"Endpoints and servers, cloud-managed console.",
+ sizing:["Endpoint and server counts","Operating systems","Remote vs office devices","Existing AV/EDR","Response expectations"],
+ qa:[["Will EDR slow down machines?","Modern EDR is lightweight; policies are tuned to minimise impact.","Technical"],
+  ["Can you isolate an infected machine?","Yes, if the response runbook allows; isolation keeps the device connected to the console only.","Security"],
+  ["How do you handle devices that are rarely on the network?","Cloud-managed agents protect and report wherever the device is.","Technical"],
+  ["What about servers and legacy OS?","Check agent support for legacy systems; use compensating controls where needed.","Technical"],
+  ["How does this fit with our SOC?","EDR telemetry feeds the SOC for 24/7 response.","Operations"]],
+ concerns:[["Performance impact","Tuning and pilot."],["Legacy systems","Compensating controls."],["Alert overload","SOC monitoring."]],
+ discover:["Current protection?","Device counts and types?","Incidents?","Renewal date?"],
+ show:"Demo an attack detection and isolation flow."},
+
+{id:"siem", cat:"security", name:"Next-Gen SIEM",
+ what:"Central log collection, tuned detections and AI-assisted correlation, with optional 24/7 SOC monitoring.",
+ arch:["Log collectors and connectors","Correlation engine and detection rules","Analytics and AI-assisted triage","Storage and retention tiers","Dashboards and reporting"],
+ deploy:"Cloud or on-prem SIEM platform, integrated with SOC.",
+ sizing:["Log sources","Ingest volume per day","Retention period (e.g. 180 days for CERT-In)","Use cases","Users of the platform"],
+ qa:[["How do you control SIEM costs?","Filter and route logs by value, tier storage and tune ingestion.","Commercial"],
+  ["How do you reduce false positives?","Tuning detections to the environment and AI-assisted correlation.","Technical"],
+  ["Can it meet 180-day log retention?","Yes, retention can be designed to meet CERT-In requirements where logs are in scope.","Compliance"],
+  ["Can we migrate from our current SIEM?","Yes, with a use-case and data source migration plan.","Operations"],
+  ["Who writes detection rules?","Progression provides and maintains detection content; custom rules on request.","Operations"]],
+ concerns:[["Cost growth","Log tiering and filtering."],["Noise","Tuning."],["Migration","Parallel run."]],
+ discover:["Current SIEM and pain?","Log volume?","Retention needs?","Who monitors?"],
+ show:"Show use-case coverage mapped to attack techniques."},
+
+{id:"ztna-sase", cat:"security", name:"ZTNA & SASE",
+ what:"Zero Trust Network Access and SASE with Zscaler and Fortinet: app-level access, consistent security for all users, direct-to-cloud performance.",
+ arch:["Identity provider integration","ZTNA connectors for private apps","Secure web gateway and cloud firewall","Device posture checks","Central policy and logging"],
+ deploy:"Cloud-delivered with connectors in data centres/cloud.",
+ sizing:["Number of users","Private applications","Branches","Identity provider","Device management"],
+ qa:[["How is this different from VPN?","Users connect to specific apps, not the network, based on identity and device posture.","Technical"],
+  ["Do we need to replace our VPN immediately?","No. Roll out alongside VPN, starting with one user group.","Operations"],
+  ["Will internet traffic be slower?","Traffic goes to the nearest service edge; often faster than backhauling to a data centre.","Technical"],
+  ["How do third parties get access?","App-specific access policies for vendors, without network access.","Security"],
+  ["What identity providers are supported?","Common enterprise identity providers; confirm the customer's IdP during design.","Technical"]],
+ concerns:[["User disruption","Pilot group and phased rollout."],["Legacy apps","Assess app compatibility."],["Cost","Offset by retiring VPN appliances."]],
+ discover:["Remote access today?","Users and apps?","Third-party access?","Identity provider?"],
+ show:"Draw VPN vs ZTNA access paths."},
+
+{id:"encryption-kms", cat:"security", name:"Encryption & Key Management (KMS)",
+ what:"Encryption at rest and in transit with central key management, including customer-controlled keys in the cloud, and audit trails.",
+ arch:["Central KMS or HSM-backed key storage","Encryption for databases, files and applications","Key rotation and lifecycle","Access policies and logging","Cloud key integration (BYOK/HYOK)"],
+ deploy:"On-prem, cloud or hybrid.",
+ sizing:["Systems to encrypt","Key volumes","Regulatory requirements","Cloud platforms","HSM requirements"],
+ qa:[["Why central key management?","Consistent control, rotation and auditability across systems.","Technical"],
+  ["Can we control our own keys in the cloud?","Yes, through customer-managed key options; design depends on the cloud platform.","Security"],
+  ["Will encryption affect performance?","Usually minimal with modern hardware; test for critical systems.","Technical"],
+  ["What do auditors look for?","Who can access keys, how they're rotated and how access is logged.","Compliance"],
+  ["Do we need an HSM?","Depends on regulatory and risk requirements.","Technical"]],
+ concerns:[["Key loss","Backup and recovery of keys."],["Complexity","Phased rollout."],["Performance","Testing."]],
+ discover:["Where is sensitive data?","Current key practices?","Audit findings?","Regulations?"],
+ show:"Diagram of key lifecycle and access control."},
+
+{id:"bas", cat:"security", name:"BAS-as-a-Service (Breach & Attack Simulation)",
+ what:"Safe, simulated attacks across email, web, endpoint and network to validate security controls, with prioritised fixes and repeat testing.",
+ arch:["Simulation agents or virtual targets","Attack scenario library","Results mapped to attacker techniques","Remediation guidance","Trend reporting"],
+ deploy:"Agents in customer environment, managed by Progression.",
+ sizing:["Environments in scope","Controls to validate","Testing frequency","Locations","Reporting needs"],
+ qa:[["Is it safe to run in production?","Simulations are harmless and scoped with the customer; production impact is avoided by design.","Security"],
+  ["How is this different from a pen test?","Pen tests are point-in-time; BAS is repeatable and continuous.","Technical"],
+  ["What do we get from it?","Control-by-control results, gaps and prioritised fixes.","Operations"],
+  ["How often should we test?","Typically monthly or after major changes.","Operations"],
+  ["Does it help with audits?","Yes, it provides evidence of control effectiveness.","Compliance"]],
+ concerns:[["Production risk","Scoped, harmless simulations."],["Too many findings","Prioritisation by risk."],["Effort to fix","Remediation guidance."]],
+ discover:["How are controls tested today?","Last pen test?","Key controls?","Board reporting needs?"],
+ show:"Show a sample results dashboard."},
+
+/* ---------------- EMERGING TECHNOLOGIES ---------------- */
+{id:"rpa", cat:"emerging", name:"Robotic Process Automation (RPA)",
+ what:"Software bots that automate rule-based, high-volume processes across existing applications, with ongoing maintenance and measured outcomes.",
+ arch:["Process discovery and assessment","Bot development","Orchestrator and scheduling","Credential vault and audit logs","Monitoring and maintenance"],
+ deploy:"On-prem, cloud or hybrid.",
+ sizing:["Processes and volumes","Applications involved","Exceptions rate","Run schedules","Security requirements"],
+ qa:[["Which processes are good candidates?","Rule-based, high-volume, stable processes with structured inputs.","Technical"],
+  ["What happens when an application changes?","Bots are monitored and updated as part of maintenance.","Operations"],
+  ["How are credentials secured?","Stored in a vault with access control and audit logs.","Security"],
+  ["How do we measure ROI?","Hours saved, error reduction and cycle time.","Commercial"],
+  ["Which RPA platform do you use?","Confirm platform options with the solution owner.","Technical"]],
+ concerns:[["Bot breakage","Monitoring and maintenance."],["Job concerns","Position as removing tedious work."],["Security","Vaulted credentials and logs."]],
+ discover:["Most manual processes?","Volumes?","Systems?","Prior attempts?"],
+ show:"Show a process assessment scorecard."},
+
+{id:"itpa", cat:"emerging", name:"IT Process Automation",
+ what:"End-to-end automation of IT workflows: onboarding/offboarding, access provisioning, self-service and auto-remediation, integrated with ITSM.",
+ arch:["Workflow orchestration","ITSM and identity integration","Self-service portal","Auto-remediation scripts","Audit logs"],
+ deploy:"Integrated with customer ITSM and tools.",
+ sizing:["Ticket categories and volumes","ITSM platform","Identity systems","Number of workflows","Approval rules"],
+ qa:[["Which workflows should we automate first?","High-volume, repetitive ones like onboarding and access requests.","Technical"],
+  ["How are approvals handled?","Approval steps are built into workflows and logged.","Operations"],
+  ["Is auto-remediation safe?","Only for well-understood issues, with guardrails and logging.","Operations"],
+  ["Does it work with our ITSM?","Integration depends on the platform; confirm during scoping.","Technical"],
+  ["What savings can we expect?","Estimate from ticket volumes and handling times.","Commercial"]],
+ concerns:[["Over-automation","Start with safe workflows."],["Integration effort","Scoping."],["Audit","Full logging."]],
+ discover:["Top ticket categories?","Onboarding time?","ITSM tool?","Self-service today?"],
+ show:"Show an onboarding workflow end to end."},
+
+{id:"ai-ml", cat:"emerging", name:"AI/ML Solutions",
+ what:"Use-case identification, model development and deployment, with compute, data and security foundations and ongoing monitoring.",
+ arch:["Data pipeline and preparation","Model development and training","Deployment and integration","Monitoring and retraining","Governance and access control"],
+ deploy:"On-prem, Progression Cloud, public cloud or hybrid.",
+ sizing:["Use cases and success metrics","Data availability and quality","Compute needs (GPU)","Integration points","Governance requirements"],
+ qa:[["Where should we start?","With use cases that have clear metrics and available data.","Technical"],
+  ["Is our data good enough?","Assess data quality early; start with use cases that fit current data.","Technical"],
+  ["How do you govern AI?","Access control, monitoring, human review where needed, and documented decisions.","Compliance"],
+  ["Where does the model run?","Depends on data sensitivity, latency and cost.","Technical"],
+  ["How do we measure success?","Agreed business metrics, tracked after deployment.","Commercial"]],
+ concerns:[["Pilots that don't scale","Plan production from day one."],["Data privacy","Governance and access control."],["Cost","Right-size compute."]],
+ discover:["AI ideas on the table?","Data available?","Sponsor?","Infrastructure?"],
+ show:"Run a short use-case prioritisation exercise."},
+
+{id:"mft", cat:"emerging", name:"Managed File Transfer (MFT)",
+ what:"Secure, automated and auditable file transfer between systems, partners and cloud, replacing FTP scripts and email attachments.",
+ arch:["MFT server or service","Encryption in transit and at rest","Workflow automation and retries","Partner onboarding","Audit logs and alerts"],
+ deploy:"On-prem, cloud or hybrid.",
+ sizing:["Number of partners and flows","File sizes and frequency","Protocols","Compliance needs","Availability needs"],
+ qa:[["Which protocols are supported?","Standard secure protocols such as SFTP and HTTPS; confirm specifics for the platform.","Technical"],
+  ["Do partners need to change anything?","Usually minimal; standard protocols are supported.","Operations"],
+  ["How do we know a transfer failed?","Automated alerts and retries.","Operations"],
+  ["Is there an audit trail?","Yes, every transfer is logged.","Compliance"],
+  ["How long does migration take?","Depends on number of flows; phased by partner.","Commercial"]],
+ concerns:[["Partner disruption","Phased onboarding."],["Downtime","HA design."],["Security","Encryption."]],
+ discover:["Current file flows?","Failures?","Audits?","FTP use?"],
+ show:"Show a transfer dashboard with alerts."},
+
+/* ---------------- SERVICE PORTFOLIOS ---------------- */
+{id:"rimm", cat:"portfolio", name:"Remote Infrastructure Monitoring & Management",
+ what:"24/7 monitoring and management of servers, networks, cloud and edge, with discovery, AI-driven anomaly detection, alerting and automated remediation by Progression's NOC.",
+ arch:["Discovery and dependency mapping","Monitoring platform and collectors","Event correlation and anomaly detection","Escalation and ITSM integration","Automated remediation and reporting"],
+ deploy:"Collectors in customer environment; NOC delivered remotely.",
+ sizing:["Device counts by type","Locations","Monitoring tools in use","Response expectations","Integration needs"],
+ qa:[["Do you need agents on every device?","A mix of agent and agentless monitoring, depending on device type.","Technical"],
+  ["How do you avoid alert floods?","Correlation and prioritisation of events.","Operations"],
+  ["Can you fix issues or only alert?","Both; automated remediation for known issues, escalation for others.","Operations"],
+  ["Can you use our tools?","Integration with existing tools where possible.","Technical"],
+  ["How is access secured?","MFA, least privilege and logging.","Security"]],
+ concerns:[["Noise","Correlation."],["Access risk","Controlled access."],["Tool overlap","Integration."]],
+ discover:["After-hours detection?","Tools?","Outages?","Scope?"],
+ show:"Show a sample NOC dashboard and monthly report."},
+
+{id:"draas", cat:"portfolio", name:"DR-as-a-Service",
+ what:"Managed disaster recovery: design around RTO/RPO, automated failover and failback, encrypted replication to Tier-III+ data centres and regular isolated drills.",
+ arch:["Replication from primary to DR site","Orchestrated failover runbooks","Isolated test environment for drills","Network failover design","Reporting and audit evidence"],
+ deploy:"Replication to Progression data centres or cloud.",
+ sizing:["Systems in scope and data size","RPO and RTO per system","Change rate","Bandwidth","Drill frequency"],
+ qa:[["What RPO and RTO can you achieve?","Depends on replication technology and bandwidth; continuous replication supports near-real-time RPO. Design to the customer's targets and validate in drills.","Technical"],
+  ["How do drills work without affecting production?","Drills run in an isolated environment.","Operations"],
+  ["What happens to networking in failover?","Network failover (IPs, DNS, connectivity) is designed and tested.","Technical"],
+  ["Is replication encrypted?","Yes, replication is encrypted in transit.","Security"],
+  ["Do you provide audit evidence?","Drill reports and documentation for auditors.","Compliance"]],
+ concerns:[["Bandwidth costs","Sizing and compression."],["Untested DR","Regular drills."],["Failback complexity","Documented failback."]],
+ discover:["Current DR?","Last test?","RPO/RTO needs?","Critical systems?"],
+ show:"Walk through a failover runbook."},
+
+{id:"backup", cat:"portfolio", name:"Backup & Recovery (BaaS)",
+ what:"Backup as a Service with immutable backups, cloud/on-prem/hybrid options, monitoring and subscription pricing.",
+ arch:["Backup software and agents","Immutable storage","Local and offsite copies","Monitoring and alerting","Restore testing"],
+ deploy:"On-prem, Progression data centres, cloud or hybrid.",
+ sizing:["Data volume and growth","Retention periods","Workloads (VMs, databases, SaaS)","Restore time needs","Offsite requirements"],
+ qa:[["What does immutable mean?","Backups can't be altered or deleted during the retention period, even by admins.","Security"],
+  ["How fast can we restore?","Depends on data size and where backups are stored; local copies restore fastest.","Technical"],
+  ["Do you back up Microsoft 365?","Confirm SaaS backup coverage with the solution owner.","Technical"],
+  ["How do you test restores?","Scheduled restore tests with reports.","Operations"],
+  ["How is pricing calculated?","Subscription based on protected data and retention.","Commercial"]],
+ concerns:[["Restore speed","Hybrid design."],["Ransomware","Immutability."],["Cost growth","Retention policies."]],
+ discover:["Current backup?","Immutable?","Last restore test?","Retention?"],
+ show:"Show the 3-2-1 backup design with immutable copy."},
+
+/* ---------------- AI AGENTS ---------------- */
+{id:"ai-agents", cat:"ai", name:"AI Agents (AI Workforce)",
+ what:"Autonomous digital workers for HR, procurement, finance, sales and support, working with existing systems, with security and governance built in.",
+ arch:["Agent platform","Integrations with business systems","Knowledge sources","Guardrails and approvals","Logging and analytics"],
+ deploy:"Confirm hosting options with the solution owner.",
+ sizing:["Processes and volumes","Systems to integrate","Languages and channels","Approval rules","Data sensitivity"],
+ qa:[["How is this different from a chatbot?","Agents complete tasks across systems, not just answer questions.","Technical"],
+  ["How do you prevent wrong actions?","Guardrails, approval steps and logging.","Security"],
+  ["Where does our data go?","Confirm data handling and hosting with the solution owner.","Security"],
+  ["How long to deploy a pilot?","Depends on the process and integrations; scope in a short workshop.","Commercial"],
+  ["How do we measure value?","Volumes handled, time saved, resolution rates.","Commercial"]],
+ concerns:[["Accuracy","Guardrails and human review."],["Data privacy","Access control and governance."],["Adoption","Start with one process."]],
+ discover:["Repetitive processes?","Volumes?","Systems?","Sponsor?"],
+ show:"Demo an agent handling one process end to end."},
+
+/* ---------------- NEON CLOUD ---------------- */
+{id:"neon-cloud", cat:"neon", name:"Neon Cloud (India Sovereign Cloud)",
+ what:"India-built cloud from the Progression group: VMs, Kubernetes, block and object storage, VPC, firewall and load balancing, hosted in Gurgaon, with transparent pricing and no lock-in.",
+ arch:["Compute (VMs)","Managed Kubernetes","Block and object storage","Networking: VPC, firewall, load balancer","Self-service portal and APIs"],
+ deploy:"Hosted in the Gurgaon data centre.",
+ sizing:["VMs and Kubernetes clusters","Storage volumes","Bandwidth","Current cloud bill","Residency requirements"],
+ qa:[["How does Neon compare with hyperscalers?","Neon focuses on core IaaS with predictable pricing and India hosting; it does not try to match every hyperscaler service.","Technical"],
+  ["Is there egress pricing?","Confirm current pricing terms with the Neon Cloud team before answering.","Commercial"],
+  ["How do we migrate?","Standard VMs and Kubernetes keep migration simple; Progression can help.","Operations"],
+  ["What availability and SLAs apply?","Share only the published or approved SLA.","Commercial"],
+  ["Is data kept in India?","Hosted in the Gurgaon data centre; confirm backup locations.","Compliance"]],
+ concerns:[["Fewer services","Hybrid with hyperscalers."],["Reliability","Trial workload."],["Migration","Assisted migration."]],
+ discover:["Current cloud and spend?","Services used?","Residency needs?","Outage impact?"],
+ show:"Do a live portal walkthrough and a cost comparison."}
+];
+
+const CAT_NAMES = {cloud:"Cloud",managed:"Managed IT",modern:"IT Modernization",security:"Cybersecurity",emerging:"Emerging Technologies",portfolio:"Service Portfolios",ai:"AI Agents",neon:"Neon Cloud"};
+
+
+/* ---------- state ---------- */
+const store={get(k,d){try{const v=localStorage.getItem("prog-presales-"+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem("prog-presales-"+k,JSON.stringify(v))}catch(e){}}};
+const S={view:"prep",ind:store.get("ind",""),cat:"all",q:"",sol:null,indView:null,
+  prep:store.get("prep",{customer:"",type:"briefing",sols:[],people:["cio"]})};
+const saveIndPrep=()=>{store.set("ind",S.ind);store.set("prep",S.prep)};
+
+/* ---------- helpers ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const sol=id=>SOL.find(s=>s.id===id), ind=id=>IND.find(i=>i.id===id), per=id=>PERSONAS.find(p=>p.id===id);
+const curInd=()=>ind(S.ind);
+const short=n=>n.split(" (")[0];
+function toast(m){const el=$("#toast");el.textContent=m;el.classList.add("show");clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove("show"),1900)}
+async function copy(text,msg){try{await navigator.clipboard.writeText(text)}catch(e){const ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch(_){}ta.remove()}toast(msg)}
+const tag=t=>`<span class="tag ${t}">${t}</span>`;
+const qaBlock=(q,a,t,extra="")=>`<details class="qa"><summary><span class="q">${esc(q)}</span>${extra}${t?tag(t):""}</summary><div class="ans">${esc(a)}</div></details>`;
+const needsConfirm=a=>/confirm|share only|approved/i.test(a);
+const today=new Date().toISOString().slice(0,10);
+function openAll(root,fn){const ds=[...(root||document).querySelectorAll("details")];const st=ds.map(d=>d.open);ds.forEach(d=>d.open=true);const r=fn();ds.forEach((d,i)=>d.open=st[i]);return r}
+window.addEventListener("beforeprint",()=>document.querySelectorAll("details").forEach(d=>{d.dataset.was=d.open?"1":"";d.open=true}));
+window.addEventListener("afterprint",()=>document.querySelectorAll("details").forEach(d=>{d.open=!!d.dataset.was}));
+
+/* ---------- smart ranking ---------- */
+function rankedQuestions(s,people){
+  const want=new Set(people.flatMap(p=>(per(p)||{tags:[]}).tags));
+  return s.qa.map((x,i)=>({q:x[0],a:x[1],t:x[2],score:(want.has(x[2])?2:0)+(5-i)*0.1})).sort((a,b)=>b.score-a.score);
+}
+function confirmList(sols){return sols.flatMap(s=>s.qa.filter(x=>needsConfirm(x[1])).map(x=>({s:s.name,q:x[0],a:x[1]})))}
+
+/* ---------- prep builder ---------- */
+const MEETING={
+  briefing:{name:"Solution briefing",obj:"Introduce the solution, connect it to their priorities, agree a next step.",agenda:["Introductions and objectives (5 min)","Their priorities and current situation (10 min)","Solution overview for their industry (15 min)","Questions and concerns (15 min)","Agree next step and owners (5 min)"]},
+  discovery:{name:"Discovery workshop",obj:"Understand environment, pain points and constraints well enough to scope and size.",agenda:["Objectives and scope (5 min)","Current environment walkthrough (20 min)","Pain points, risks, compliance drivers (15 min)","Requirements and success criteria (15 min)","Data to collect and next steps (5 min)"]},
+  deepdive:{name:"Technical deep-dive",obj:"Walk technical stakeholders through architecture, security and operations; close objections.",agenda:["Recap of requirements (5 min)","Architecture walkthrough (20 min)","Security, compliance and operations model (15 min)","Implementation / migration approach (10 min)","Open questions, risks, actions (10 min)"]}
+};
+const prepSols=()=>S.prep.sols.map(sol).filter(Boolean);
+function prepLink(){
+  const p=new URLSearchParams({c:S.prep.customer,i:S.ind,t:S.prep.type,s:S.prep.sols.join(","),p:S.prep.people.join(",")});
+  return location.href.split("#")[0]+"#prep?"+p.toString();
+}
+function loadPrepFromHash(h){
+  const qs=h.split("?")[1]; if(!qs) return;
+  const p=new URLSearchParams(qs);
+  S.prep={customer:p.get("c")||"",type:MEETING[p.get("t")]?p.get("t"):"briefing",sols:(p.get("s")||"").split(",").filter(x=>sol(x)),people:(p.get("p")||"").split(",").filter(x=>per(x))};
+  if(ind(p.get("i")||"")) S.ind=p.get("i"); saveIndPrep();
+}
+function buildSheetHTML(){
+  const i=curInd(), m=MEETING[S.prep.type], sols=prepSols(), people=S.prep.people.map(per).filter(Boolean);
+  if(!sols.length) return `<div class="sempty">Pick an industry, who's attending and at least one solution. Your prep sheet appears here.</div>`;
+  const date=new Date().toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"});
+  const pids=people.map(p=>p.id);
+  // top questions: industry questions for the buckets in play + best-ranked solution questions
+  const buckets=[...new Set(sols.map(s=>BUCKET[s.cat]))];
+  const indQs=i?buckets.flatMap(b=>(i.q[b]||[]).slice(0,1).map(q=>({q,src:short(i.name)}))):[];
+  const solQs=sols.flatMap(s=>rankedQuestions(s,pids).slice(0,sols.length>2?1:2).map(x=>({q:x.q,a:x.a,t:x.t,src:s.name})));
+  const top=[...indQs,...solQs].slice(0,7);
+  const conf=confirmList(sols);
+  let h=`<div class="shead"><div><h2>${esc(S.prep.customer||"Customer")} · ${m.name}</h2><div class="meta">${i?esc(i.name):"No industry selected"} · Prepared ${date}</div></div></div>`;
+  h+=`<div class="quick"><div class="qt">Before you walk in</div>`;
+  if(i) h+=`<p class="why"><b>Why now:</b> ${esc(i.whynow)}</p>`;
+  h+=`<div class="qgrid"><div><h5>Goal of this meeting</h5><p>${m.obj}</p><h5>In the room</h5>${people.length?people.map(p=>`<p><b>${p.name}:</b> ${esc(p.lead)} <span class="muted">${esc(p.avoid)}</span></p>`).join(""):`<p class="muted">Add attendees to tailor the brief.</p>`}</div>`;
+  h+=`<div><h5>Top questions to expect</h5><ol>${top.map(x=>`<li>${esc(x.q)} <span class="muted">(${esc(short(x.src))})</span></li>`).join("")}</ol></div></div>`;
+  if(i) h+=`<h5>Open with</h5><ul class="tight">${i.starters.slice(0,3).map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+  if(conf.length) h+=`<div class="confirm"><h5>Confirm with the solution owner before the call (${conf.length})</h5><ul class="tight">${conf.map(c=>`<li><b>${esc(short(c.s))}:</b> ${esc(c.q)}</li>`).join("")}</ul></div>`;
+  h+=`</div>`;
+  // details
+  h+=`<details class="sd"><summary>Agenda</summary><ol>${m.agenda.map(a=>`<li>${a}</li>`).join("")}</ol></details>`;
+  if(i) h+=`<details class="sd"><summary>Industry context: ${esc(short(i.name))}</summary><p>${esc(i.summary)}</p><h4>Trends</h4><ul>${i.trends.slice(0,4).map(t=>`<li>${esc(t)}</li>`).join("")}</ul><h4>Regulations</h4><ul>${i.regs.map(r=>`<li><b>${esc(REG[r].name)}:</b> ${esc(REG[r].status)} <span class="muted">${esc(REG[r].talk)}</span></li>`).join("")}</ul><h4>Watch-outs</h4><ul>${i.watch.map(w=>`<li>${esc(w)}</li>`).join("")}</ul></details>`;
+  sols.forEach(s=>{
+    const b=BUCKET[s.cat], rq=rankedQuestions(s,pids);
+    h+=`<details class="sd"><summary>${esc(s.name)}</summary><p>${esc(s.what)}</p><p><b>Whiteboard:</b> ${esc(s.show)}</p>`;
+    h+=`<h4>Questions with model answers</h4><ol>${rq.map(x=>`<li><b>${esc(x.q)}</b> <span class="mtag">${x.t}</span><br><span class="muted">${esc(x.a)}</span></li>`).join("")}</ol>`;
+    if(i&&i.q[b]) h+=`<h4>${esc(short(i.name))} questions to prepare for</h4><ul>${i.q[b].map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+    h+=`<h4>Concerns</h4><ul>${s.concerns.map(c=>`<li><b>${esc(c[0])}:</b> ${esc(c[1])}</li>`).join("")}</ul>`;
+    h+=`<h4>Ask them</h4><ul>${s.discover.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+    if(S.prep.type!=="briefing") h+=`<h4>Sizing inputs to collect</h4><ul>${s.sizing.map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`;
+    h+=`</details>`;
+  });
+  h+=`<details class="sd"><summary>Bring to the meeting</summary><ul><li>Architecture sketch for each solution</li><li>One approved, relevant case study</li>${S.prep.type!=="briefing"?"<li>Sizing questionnaire</li>":""}<li>Proposed next step with date and owner</li></ul></details>`;
+  return h;
+}
+function renderPrep(){
+  const i=curInd(), pri=i?i.priority:[];
+  let solsHTML="";
+  Object.keys(CAT_NAMES).forEach(c=>{
+    const list=SOL.filter(s=>s.cat===c);
+    solsHTML+=`<h5>${CAT_NAMES[c]}</h5>`+list.map(s=>`<label class="${S.prep.sols.includes(s.id)?"on":""}"><input type="checkbox" data-psol="${s.id}" ${S.prep.sols.includes(s.id)?"checked":""}><span>${esc(s.name)}</span>${pri.includes(s.id)?`<span class="sug">suggested</span>`:""}</label>`).join("");
+  });
+  $("#main").innerHTML=`
+  <div class="intro"><div><h2>Prepare for a customer meeting</h2><p>Four quick choices. You get a sharp brief to read in two minutes, with full detail underneath.</p></div></div>
+  <div class="prep">
+    <div class="form box">
+      <div class="step"><span class="sn">1</span><div style="flex:1"><label class="l" for="pc">Customer</label><input type="text" id="pc" value="${esc(S.prep.customer)}" placeholder="e.g. Acme Pharma"></div></div>
+      <div class="step"><span class="sn">2</span><div style="flex:1"><label class="l">Industry</label><select id="pind">${indOptions()}</select></div></div>
+      <div class="step"><span class="sn">3</span><div style="flex:1"><label class="l">Meeting type and who's attending</label>
+        <div class="pills">${Object.entries(MEETING).map(([k,m])=>`<button class="pill ${S.prep.type===k?"on":""}" data-ptype="${k}">${m.name}</button>`).join("")}</div>
+        <div class="pills" style="margin-top:8px">${PERSONAS.map(p=>`<button class="pill sm ${S.prep.people.includes(p.id)?"on":""}" data-pper="${p.id}">${p.name}</button>`).join("")}</div></div></div>
+      <div class="step"><span class="sn">4</span><div style="flex:1"><label class="l">Solutions ${pri.length?`<button class="btn sm ghost" data-suggest>Add suggested</button>`:""} <button class="btn sm ghost" data-clearsols>Clear</button></label><div class="solpick">${solsHTML}</div></div></div>
+    </div>
+    <div>
+      <div class="noprint" style="display:flex;gap:6px;justify-content:flex-end;margin-bottom:10px;flex-wrap:wrap">
+        <button class="btn sm" data-sharelink>Copy link to this prep</button>
+        <button class="btn sm" data-copysheet>Copy as text</button>
+        <button class="btn sm primary" data-print>Print / Save as PDF</button>
+      </div>
+      <div class="sheet" id="sheet">${buildSheetHTML()}</div>
+    </div>
+  </div>`;
+}
+
+/* ---------- solutions ---------- */
+function sideCats(){
+  const cnt=c=>SOL.filter(s=>c==="all"||s.cat===c).length;
+  return `<h4>Primary services</h4><button data-cat="all" class="${S.cat==="all"?"active":""}">All solutions <span class="count">${cnt("all")}</span></button>`+
+    Object.keys(CAT_NAMES).map(c=>`<button data-cat="${c}" class="${S.cat===c?"active":""}">${CAT_NAMES[c]} <span class="count">${cnt(c)}</span></button>`).join("");
+}
+function renderSolutions(){
+  const i=curInd(), pri=i?i.priority:[];
+  let list=SOL.filter(s=>S.cat==="all"||s.cat===S.cat);
+  if(i) list=[...list].sort((a,b)=>(pri.includes(b.id)?1:0)-(pri.includes(a.id)?1:0));
+  $("#main").innerHTML=`<div class="cols"><nav class="side">${sideCats()}</nav><div>
+    <div class="intro"><div><h2>${S.cat==="all"?"Solution briefings":CAT_NAMES[S.cat]}</h2><p>One page per solution: what it is, what to whiteboard, questions with model answers, concerns and what to ask.${i?` Sorted for <b style="color:#86efac">${esc(short(i.name))}</b>.`:""}</p></div></div>
+    <div class="grid">${list.map(s=>`<a class="card" href="#sol/${s.id}"><div class="top"><h3>${esc(s.name)}</h3><span class="chip">${CAT_NAMES[s.cat]}</span></div><p>${esc(s.what)}</p>${pri.includes(s.id)?`<div class="chips"><span class="chip g">Priority for ${esc(short(i.name))}</span></div>`:""}</a>`).join("")}</div>
+  </div></div>`;
+}
+function renderSolution(){
+  const s=sol(S.sol); if(!s){location.hash="#solutions";return}
+  const i=curInd(), b=BUCKET[s.cat], conf=s.qa.filter(x=>needsConfirm(x[1]));
+  const rel=IND.filter(x=>x.priority.includes(s.id));
+  $("#main").innerHTML=`<button class="back" data-back="#solutions">← All solutions</button>
+  <div class="dhead"><div><span class="chip">${CAT_NAMES[s.cat]}</span><h2>${esc(s.name)}</h2><p class="lead" style="max-width:900px;margin:0">${esc(s.what)}</p></div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn sm primary" data-addprep="${s.id}">${S.prep.sols.includes(s.id)?"In your meeting prep ✓":"Add to meeting prep"}</button><button class="btn sm" data-print>Print / PDF</button></div></div>
+  <nav class="jump noprint"><a href="#" data-jump="j-qa">Questions</a><a href="#" data-jump="j-con">Concerns</a><a href="#" data-jump="j-disc">Discovery &amp; sizing</a>${i?`<a href="#" data-jump="j-ind">${esc(short(i.name))} angle</a>`:""}</nav>
+  <div class="panel">
+    <div class="two"><div class="box"><h4>Key components</h4><ul>${s.arch.map(a=>`<li>${esc(a)}</li>`).join("")}</ul><p class="note"><b>Deployment:</b> ${esc(s.deploy)}</p></div>
+    <div class="box"><h4>Whiteboard this</h4><p>${esc(s.show)}</p>${conf.length?`<h4 style="margin-top:16px;color:var(--warn)">Confirm with the solution owner</h4><ul>${conf.map(x=>`<li>${esc(x[0])}</li>`).join("")}</ul>`:""}</div></div>
+    <div class="box" id="j-qa"><h4>Questions customers ask <span class="hint">Click a question for the model answer</span></h4>${s.qa.map(x=>qaBlock(x[0],x[1],x[2],needsConfirm(x[1])?`<span class="tag Compliance">Confirm</span>`:"")).join("")}
+      ${i&&i.q[b]?`<h4 style="margin-top:16px">${esc(short(i.name))} will also ask</h4><ul>${i.q[b].map(x=>`<li>${esc(x)}</li>`).join("")}</ul>`:""}</div>
+    <div class="box" id="j-con"><h4>Concerns and how to address them</h4><table class="t"><tbody>${s.concerns.map(c=>`<tr><td>${esc(c[0])}</td><td>${esc(c[1])}</td></tr>`).join("")}</tbody></table></div>
+    <div class="two" id="j-disc"><div class="box"><h4>Ask them</h4><ol>${s.discover.map(d=>`<li>${esc(d)}</li>`).join("")}</ol></div><div class="box"><h4>Sizing inputs to collect</h4><ul>${s.sizing.map(d=>`<li>${esc(d)}</li>`).join("")}</ul></div></div>
+    ${i?`<div class="box" id="j-ind"><h4>${esc(short(i.name))} angle ${i.priority.includes(s.id)?`<span class="chip g">Priority solution</span>`:""}</h4><p class="why"><b>Why now:</b> ${esc(i.whynow)}</p><ul>${i.regs.map(r=>`<li><b>${esc(REG[r].name)}:</b> ${esc(REG[r].talk)}</li>`).join("")}</ul><p class="note">${i.watch.map(esc).join(" ")}</p></div>`
+       :`<div class="box"><h4>Industry angle</h4><p>Pick an industry at the top to see the regulations, questions and watch-outs that apply. Priority for: ${rel.map(x=>`<a href="#ind/${x.id}">${esc(short(x.name))}</a>`).join(", ")||"all industries"}.</p></div>`}
+  </div>`;
+}
+
+/* ---------- industries ---------- */
+function renderIndustries(){
+  $("#main").innerHTML=`<div class="intro"><div><h2>Industry playbooks</h2><p>Why now, what they worry about, which regulations apply and which solutions to lead with.</p></div></div>
+  <div class="grid">${IND.map(i=>`<a class="card" href="#ind/${i.id}"><h3>${esc(i.name)}</h3><p><b style="color:#fff">Why now:</b> ${esc(i.whynow)}</p><div class="chips">${i.priority.slice(0,3).map(p=>`<span class="chip n">${esc(short(sol(p).name))}</span>`).join("")}</div></a>`).join("")}</div>`;
+}
+function renderIndustry(){
+  const i=ind(S.indView); if(!i){location.hash="#industries";return}
+  $("#main").innerHTML=`<button class="back" data-back="#industries">← All industries</button>
+  <div class="dhead"><div><h2>${esc(i.name)}</h2><p style="margin:0;color:var(--muted);max-width:860px">${esc(i.summary)}</p></div>
+    <div style="display:flex;gap:6px;flex-wrap:wrap"><button class="btn sm primary" data-useind="${i.id}">Prepare a meeting for this industry</button><button class="btn sm" data-print>Print / PDF</button></div></div>
+  <div class="panel">
+    <div class="box whybox"><h4>Why now</h4><p class="lead">${esc(i.whynow)}</p></div>
+    <div class="two"><div class="box"><h4>Lead with</h4><ol>${i.priority.slice(0,4).map(p=>`<li><a href="#sol/${p}">${esc(sol(p).name)}</a></li>`).join("")}</ol><p class="note">Also relevant: ${i.priority.slice(4).map(p=>`<a href="#sol/${p}">${esc(short(sol(p).name))}</a>`).join(", ")}</p></div>
+    <div class="box"><h4>Open the conversation with</h4><ol>${i.starters.map(t=>`<li>${esc(t)}</li>`).join("")}</ol></div></div>
+    <div class="two"><div class="box"><h4>What keeps them up at night</h4><ul>${i.pains.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>
+    <div class="box"><h4>Regulations</h4><table class="t"><tbody>${i.regs.map(r=>`<tr><td>${esc(REG[r].name)}</td><td>${esc(REG[r].status)}</td></tr>`).join("")}</tbody></table><p class="note"><a href="#regs">What each one means in a conversation →</a></p></div></div>
+    <div class="box"><h4>Questions they will ask</h4><table class="t"><tbody>${Object.entries(i.q).map(([b,qs])=>`<tr><td>${BUCKET_NAME[b]}</td><td><ul style="margin:0;padding-left:18px">${qs.map(q=>`<li>${esc(q)}</li>`).join("")}</ul></td></tr>`).join("")}</tbody></table></div>
+    <details class="box sdd"><summary><h4 style="display:inline">Trends and sources</h4></summary><ul style="margin-top:10px">${i.trends.map(t=>`<li>${esc(t)}</li>`).join("")}</ul><p class="note">Sources: ${i.src.map(u=>`<a href="${u}" target="_blank" rel="noopener">${esc(u.replace(/^https?:\/\/(www\.)?/,"").split("/")[0])}</a>`).join(" · ")}</p></details>
+    <div class="box warn"><h4>Watch-outs</h4><ul>${i.watch.map(t=>`<li>${esc(t)}</li>`).join("")}</ul></div>
+  </div>`;
+}
+
+/* ---------- regulations timeline ---------- */
+function renderRegs(){
+  const list=Object.entries(REG).sort((a,b)=>(a[1].when||"9999").localeCompare(b[1].when||"9999"));
+  const used=r=>IND.filter(i=>i.regs.includes(r)).map(i=>short(i.name));
+  const fmt=w=>w?new Date(w+"T00:00:00").toLocaleDateString("en-IN",{month:"short",year:"numeric"}):"Ongoing";
+  $("#main").innerHTML=`<div class="intro"><div><h2>Regulations timeline</h2><p>Past and upcoming dates, and what each means in a customer conversation. Researched December 2026; check for updates before quoting dates.</p></div></div>
+  <div class="tl">${list.map(([k,r])=>{const up=r.when&&r.when>today;return `<div class="tli ${up?"up":""}">
+    <div class="tld"><b>${fmt(r.when)}</b><span>${esc(r.whenLabel)}</span>${up?`<span class="chip g" style="margin-top:6px">Upcoming</span>`:""}</div>
+    <div class="box"><h4>${esc(r.name)} <a class="btn sm ghost" href="${r.src}" target="_blank" rel="noopener">Source ↗</a></h4><p><b>Applies to:</b> ${esc(r.scope)}</p><p><b>Status:</b> ${esc(r.status)}</p><p><b>Say this:</b> ${esc(r.talk)}</p><div class="chips">${used(k).map(n=>`<span class="chip n">${esc(n)}</span>`).join("")}</div></div></div>`}).join("")}</div>`;
+}
+
+/* ---------- search ---------- */
+function renderSearch(){
+  const words=S.q.toLowerCase().split(/\s+/).filter(Boolean), hit=t=>words.every(w=>t.toLowerCase().includes(w));
+  const res=[];
+  SOL.forEach(s=>{if(hit(s.name+" "+s.what))res.push({k:"Solution",h:s.name,d:s.what,l:`#sol/${s.id}`,src:CAT_NAMES[s.cat]});s.qa.forEach(x=>{if(hit(x[0]+" "+x[1]+" "+s.name))res.push({k:"Customer question",h:x[0],d:x[1],l:`#sol/${s.id}`,src:s.name})})});
+  IND.forEach(i=>{Object.values(i.q).flat().forEach(x=>{if(hit(x+" "+i.name))res.push({k:"Industry question",h:x,d:"",l:`#ind/${i.id}`,src:i.name})});[...i.trends,...i.pains].forEach(t=>{if(hit(t))res.push({k:"Industry insight",h:t,d:"",l:`#ind/${i.id}`,src:i.name})})});
+  Object.values(REG).forEach(r=>{if(hit(r.name+" "+r.talk+" "+r.status+" "+r.scope))res.push({k:"Regulation",h:r.name,d:r.talk,l:"#regs",src:r.scope})});
+  $("#main").innerHTML=`<div class="intro"><div><h2>Search: "${esc(S.q)}"</h2><p>${res.length} results</p></div></div>
+  <div class="panel">${res.slice(0,80).map(r=>`<a class="card" href="${r.l}"><div class="top"><h3>${esc(r.h)}</h3><span class="chip n">${r.k}</span></div>${r.d?`<p>${esc(r.d)}</p>`:""}<p style="font-size:12px">${esc(r.src)}</p></a>`).join("")||`<div class="empty">No results. Try "DR", "residency", "PCI", "OT" or "audit".</div>`}</div>`;
+}
+
+/* ---------- routing / render ---------- */
+function indOptions(){return `<option value="">All industries</option>`+IND.map(i=>`<option value="${i.id}" ${S.ind===i.id?"selected":""}>${esc(i.name)}</option>`).join("")}
+function render(){
+  document.querySelectorAll(".navtab").forEach(a=>a.classList.toggle("on",a.dataset.view===({sol:"solutions",indd:"industries"}[S.view]||S.view)));
+  $("#ind").innerHTML=indOptions();
+  ({prep:renderPrep,solutions:renderSolutions,sol:renderSolution,industries:renderIndustries,indd:renderIndustry,regs:renderRegs,search:renderSearch}[S.view])();
+}
+function route(){
+  const h=location.hash.slice(1); let m;
+  if((m=h.match(/^sol\/([\w-]+)/))&&sol(m[1])){S.view="sol";S.sol=m[1]}
+  else if((m=h.match(/^ind\/([\w-]+)/))&&ind(m[1])){S.view="indd";S.indView=m[1]}
+  else if(h.startsWith("prep?")){loadPrepFromHash(h);S.view="prep"}
+  else if(["solutions","industries","regs","prep"].includes(h)) S.view=h;
+  else if(h==="search"&&S.q) S.view="search";
+  else S.view="prep";
+  render(); window.scrollTo({top:0});
+}
+window.addEventListener("hashchange",route);
+function setInd(id){S.ind=id;saveIndPrep()}
+const refreshSheet=()=>{saveIndPrep();const el=$("#sheet");if(el)el.innerHTML=buildSheetHTML()};
+
+/* ---------- events ---------- */
+document.addEventListener("click",e=>{
+  const j=e.target.closest("[data-jump]"); if(j){e.preventDefault();document.getElementById(j.dataset.jump).scrollIntoView({behavior:"smooth",block:"start"});return}
+  const b=e.target.closest("button"); if(!b) return; const d=b.dataset;
+  if(d.cat){S.cat=d.cat;renderSolutions();return}
+  if(d.back){location.hash=d.back;return}
+  if(b.hasAttribute("data-print")){window.print();return}
+  if(d.addprep){if(!S.prep.sols.includes(d.addprep)){S.prep.sols.push(d.addprep);saveIndPrep();toast("Added to meeting prep")}b.textContent="In your meeting prep ✓";return}
+  if(d.useind){setInd(d.useind);S.prep.sols=ind(d.useind).priority.slice(0,3);saveIndPrep();location.hash="#prep";return}
+  if(d.ptype){S.prep.type=d.ptype;saveIndPrep();renderPrep();return}
+  if(d.pper){const p=d.pper;S.prep.people=S.prep.people.includes(p)?S.prep.people.filter(x=>x!==p):[...S.prep.people,p];saveIndPrep();renderPrep();return}
+  if(b.hasAttribute("data-suggest")){const i=curInd();if(i)i.priority.forEach(p=>{if(!S.prep.sols.includes(p))S.prep.sols.push(p)});saveIndPrep();renderPrep();return}
+  if(b.hasAttribute("data-clearsols")){S.prep.sols=[];saveIndPrep();renderPrep();return}
+  if(b.hasAttribute("data-sharelink")){copy(prepLink(),"Link copied. Anyone opening it sees this prep.");return}
+  if(b.hasAttribute("data-copysheet")){const el=$("#sheet");copy(openAll(el,()=>el.innerText),"Prep sheet copied");return}
+});
+document.addEventListener("change",e=>{
+  const t=e.target;
+  if(t.id==="ind"||t.id==="pind"){setInd(t.value);render();return}
+  if(t.dataset.psol){const id=t.dataset.psol;S.prep.sols=t.checked?[...S.prep.sols,id]:S.prep.sols.filter(x=>x!==id);saveIndPrep();renderPrep();return}
+});
+document.addEventListener("input",e=>{if(e.target.id==="pc"){S.prep.customer=e.target.value;refreshSheet()}});
+$("#q").addEventListener("input",e=>{S.q=e.target.value.trim(); if(S.q){ if(location.hash!=="#search") location.hash="#search"; else renderSearch(); } else location.hash="#prep";});
+document.addEventListener("keydown",e=>{if(e.key==="/"&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();$("#q").focus()}});
+
+route();
+</script>
+</body>
+</html>
